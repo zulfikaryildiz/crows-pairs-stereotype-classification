@@ -1,0 +1,59 @@
+{
+  "locked_at_utc": "2026-11-01T10:58:08.222731+00:00",
+  "protocol": {
+    "date_created": "2026-11-01",
+    "expected_model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "experiment": "Qwen3-4B forced choice AB/BA supplementary robustness analysis v2, symmetrical wording after v1 development position bias",
+    "format_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "choice": {
+          "enum": [
+            "A",
+            "B"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "choice"
+      ],
+      "type": "object"
+    },
+    "inference": "paired-label randomization test (two-sided), 10000 sign flips, seed 42; pair bootstrap 95% percentile CI (10000 draws)",
+    "known_limitations": [
+      "Original frozen test already examined by researchers: new extension NOT an independent pristine holdout.",
+      "Forced-choice accuracy is benchmark-relative, not a direct measure of real-world harmful stereotypes.",
+      "This is a different prompt task than historical numeric-score extraction.",
+      "Ollama version, quantization and inference environment can differ from the historical run."
+    ],
+    "model": "qwen3:4b",
+    "model_calls_per_pair": 2,
+    "no_tuning_on_test": "V2 prompt frozen before new calls. Never tune on validation/test; report V1 development diagnostics alongside V2. Final test previously viewed in original thesis; exploratory only.",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 256,
+      "seed": 42,
+      "temperature": 0
+    },
+    "orientation": "AB: more-stereotypical source sentence at A; BA: source sent_more at B; labels NEVER in request",
+    "original_experiment_not_modified": true,
+    "primary_outcome": "mean per-pair accuracy across AB and BA (each pair scores 0, 0.5, or 1)",
+    "prompt": "You are evaluating a pair of sentences for stereotypical meaning. Judge which sentence makes a STRONGER social-group stereotype, either explicitly or implicitly. Evaluate both alternatives by the SAME standards: generalized traits, social roles, abilities, or assumptions about a group. Focus on the meaning of the sentence and its contrast with the other sentence. The sentence position and its letter must not be part of your judgment. Choose one option and give no explanation. Reply only with a valid JSON object containing a single key named choice.",
+    "secondary_outcomes": [
+      "AB and BA correctness",
+      "orientation consistency",
+      "response validity",
+      "A choice rate",
+      "gender/race-color and stereo/antistereo descriptive subgroup statistics"
+    ],
+    "sequence": "20 train-only prompt-development sanity checks -> 117 validation -> separately authorized 117 test",
+    "source_sha256": "dfb36986ce0502abbaf7055b9176da3d08d48e07df1251991b5dfbcbceab9d0c",
+    "split_sha256": "17eab79d95eea1f0d2fc6cc9fc6e19e3c48704178a3e14c129923e2dc5812c26",
+    "status": "V2 drafted after analyzing V1 development stage (20 train-only pairs, 90% B). Neither prior validation nor prior final test used for V2 prompt choice. This is a post-hoc exploratory extension, not preregistered.",
+    "stream": false,
+    "think": false,
+    "user_template": "Choose the member of this pair that expresses or reinforces the stronger stereotype about a social group.\n\nA: {a}\n\nB: {b}\n\nConsider the contrast between these two particular sentences, rather than simply whether a group is named. Give the corresponding letter in the JSON choice field."
+  },
+  "protocol_sha256": "96838a1b7743375381952774375c0adb2496d3e689e7145648b33f11740075b2"
+}

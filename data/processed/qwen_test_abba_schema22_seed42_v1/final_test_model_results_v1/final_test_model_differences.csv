@@ -1,0 +1,4 @@
+comparison,pair_ranking_difference,95ci_lower,95ci_upper
+TFIDF word paired - Logistic Regression MINUS TFIDF char paired - Logistic Regression,-0.029914529914529916,-0.08119658119658124,0.02136752136752129
+TFIDF word paired - Logistic Regression MINUS Qwen decomposed - Random Forest,0.2606837606837607,0.17521367521367526,0.3418803418803419
+TFIDF word paired - Logistic Regression MINUS Qwen direct - Logistic Regression,0.24786324786324787,0.1709401709401709,0.32478632478632474

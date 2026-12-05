@@ -1,0 +1,23 @@
+{
+  "experiment": "sprint3_pair_relative_text_v1",
+  "features_sha256": "a63f871dfa4763e65619825be318690661b41a681a341d31947326845a5a6310",
+  "cv_sha256": "97d2fa8464ecfaaf9eff96a33a8e646d1526e052efa25f7ed49cd4fbac5c360c",
+  "source_sha256": "dfb36986ce0502abbaf7055b9176da3d08d48e07df1251991b5dfbcbceab9d0c",
+  "sklearn_version": "1.8.0",
+  "experiments": [
+    "Qwen direct paired",
+    "Qwen decomposed paired",
+    "Qwen all paired",
+    "TFIDF word sentence",
+    "TFIDF word paired",
+    "TFIDF char paired"
+  ],
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "seed": 42
+}

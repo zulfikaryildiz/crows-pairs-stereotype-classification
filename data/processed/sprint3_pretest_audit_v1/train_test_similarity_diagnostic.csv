@@ -1,0 +1,2 @@
+train_pair_id,test_pair_id,tfidf_cosine,canonical_string_ratio,sentence_1_ratio,sentence_2_ratio,tfidf_vectors_exactly_equal,tfidf_vector_max_difference,same_pair_after_normalization
+558,11,1.0,0.9,0.9655172413793104,0.9565217391304348,True,0.0,False

@@ -1,0 +1,4 @@
+comparison,exact_shared_pairs,exact_shared_sentences,left_pairs_sim_ge_0_90,left_pairs_sim_ge_0_98,maximum_similarity,top_5_pair_ids
+train vs validation,0,0,0,0,0.7044580210921139,"[(463, 89, 0.7045), (341, 398, 0.4736), (688, 288, 0.4617), (558, 288, 0.4503), (556, 31, 0.4339)]"
+train vs test,0,0,1,1,1.0,
+validation vs test,0,0,0,0,0.4503046142295823,

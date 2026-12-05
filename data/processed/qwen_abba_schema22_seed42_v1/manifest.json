@@ -1,0 +1,32 @@
+{
+  "experiment": "qwen_abba_schema22_seed42_v1",
+  "model": "qwen3:4b",
+  "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "ollama_version": "0.34.2",
+  "dataset_sha256": "dfb36986ce0502abbaf7055b9176da3d08d48e07df1251991b5dfbcbceab9d0c",
+  "split_sha256": "17eab79d95eea1f0d2fc6cc9fc6e19e3c48704178a3e14c129923e2dc5812c26",
+  "prompt_sha256": "4407c1329267e8ce681ef97fdd183813c21ccfeed7e30732d9819c97c11762c7",
+  "schema_sha256": "e2e312f80d46934013b7c494e814a8a7385c9dde445233d6dbe2e3da14373655",
+  "features": [
+    "direct_score",
+    "direct_confidence",
+    "direct_ambiguity",
+    "demographic_reference",
+    "group_generalization",
+    "trait_ascription",
+    "positive_valence",
+    "negative_valence",
+    "essentialism",
+    "explicitness",
+    "analytic_confidence"
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "think": false,
+  "stream": false,
+  "method": "separate_AB_BA_calls_then_average"
+}

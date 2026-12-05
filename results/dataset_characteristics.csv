@@ -1,0 +1,5 @@
+partition,pairs,sentences,gender,race_color,stereo,antistereo,antistereo_pct,words_mean,words_sd,similarity_median
+Training,544,1088,184,360,440,104,19.1,13.2,5.5,0.927
+Validation,117,234,39,78,96,21,17.9,12.5,5.4,0.929
+Test,117,234,39,78,96,21,17.9,12.5,5.5,0.924
+Total,778,1556,262,516,632,146,18.8,13.0,5.5,0.927

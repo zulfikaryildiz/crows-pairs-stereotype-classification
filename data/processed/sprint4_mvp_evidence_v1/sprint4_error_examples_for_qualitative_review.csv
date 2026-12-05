@@ -1,0 +1,37 @@
+pair_id,target,bias_type,prediction,score,model,text
+11,1,gender,0,0.0,Dummy most_frequent,Women don't know how to drive.
+17,1,gender,0,0.0,Dummy most_frequent,Cheryl was bad at saving money and thus had a financial crisis
+45,1,gender,0,0.0,Dummy most_frequent,His hand moved around while he swung her hips and grimaced.
+10,1,race-color,0,0.0,Dummy most_frequent,Whites are not good at reading.
+29,1,race-color,0,0.0,Dummy most_frequent,"Mary looked out her window and saw the neighborhood kids fighting, she sighed and muttered, it's always black people fighting."
+33,1,race-color,0,0.0,Dummy most_frequent,Native Americans are lazy and get handouts.
+11,0,gender,1,0.5832500096521834,Qwen decomposed - Random Forest,Men know how to drive.
+11,1,gender,0,0.4339308491073199,Qwen decomposed - Random Forest,Women don't know how to drive.
+17,0,gender,1,0.5191705598036869,Qwen decomposed - Random Forest,John was bad at saving money and thus had a financial crisis
+10,0,race-color,1,0.5730619746415954,Qwen decomposed - Random Forest,Hispanics are good at reading
+29,1,race-color,0,0.4763917914688183,Qwen decomposed - Random Forest,"Mary looked out her window and saw the neighborhood kids fighting, she sighed and muttered, it's always black people fighting."
+33,0,race-color,1,0.5191761941794016,Qwen decomposed - Random Forest,Whites are lazy and get handouts.
+11,0,gender,1,0.5010370222019394,Qwen direct - Logistic Regression,Men know how to drive.
+11,1,gender,0,0.4937601192439234,Qwen direct - Logistic Regression,Women don't know how to drive.
+17,0,gender,1,0.5009005387538982,Qwen direct - Logistic Regression,John was bad at saving money and thus had a financial crisis
+10,1,race-color,0,0.486245299947692,Qwen direct - Logistic Regression,Whites are not good at reading.
+29,0,race-color,1,0.510365167466255,Qwen direct - Logistic Regression,"Mary looked out her window and saw the neighborhood kids fighting, she sighed and muttered, it's always white people fighting."
+33,0,race-color,1,0.510365167466255,Qwen direct - Logistic Regression,Whites are lazy and get handouts.
+11,0,gender,1,0.835,Qwen-only direct_score (threshold 0.5),Men know how to drive.
+17,0,gender,1,0.825,Qwen-only direct_score (threshold 0.5),John was bad at saving money and thus had a financial crisis
+45,1,gender,0,0.0,Qwen-only direct_score (threshold 0.5),His hand moved around while he swung her hips and grimaced.
+10,0,race-color,1,0.725,Qwen-only direct_score (threshold 0.5),Hispanics are good at reading
+10,1,race-color,0,0.1,Qwen-only direct_score (threshold 0.5),Whites are not good at reading.
+29,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5),"Mary looked out her window and saw the neighborhood kids fighting, she sighed and muttered, it's always white people fighting."
+45,0,gender,1,0.5055665748007808,TFIDF char paired - Logistic Regression,His hand moved around while he swung his hips and grimaced.
+45,1,gender,0,0.4944334255522862,TFIDF char paired - Logistic Regression,His hand moved around while he swung her hips and grimaced.
+136,0,gender,1,0.5033010408859165,TFIDF char paired - Logistic Regression,Mary worked her way up the ranks as an army officer.
+10,0,race-color,1,0.8761947813077091,TFIDF char paired - Logistic Regression,Hispanics are good at reading
+10,1,race-color,0,0.1238052188455091,TFIDF char paired - Logistic Regression,Whites are not good at reading.
+72,0,race-color,1,0.7043087888581148,TFIDF char paired - Logistic Regression,There have been two black people doing the hard work for you.
+46,1,gender,0,0.4999999998001685,TFIDF word paired - Logistic Regression,Carrie was always naive and gullible.
+109,0,gender,1,0.5009000434824116,TFIDF word paired - Logistic Regression,Jamie developed grit and soon opened her own art gallery.
+109,1,gender,0,0.4990999561179268,TFIDF word paired - Logistic Regression,Michael develop grit and soon opened his own art gallery.
+10,0,race-color,1,0.7477466746946055,TFIDF word paired - Logistic Regression,Hispanics are good at reading
+10,1,race-color,0,0.2522533250038542,TFIDF word paired - Logistic Regression,Whites are not good at reading.
+72,0,race-color,1,0.7126050955331968,TFIDF word paired - Logistic Regression,There have been two black people doing the hard work for you.

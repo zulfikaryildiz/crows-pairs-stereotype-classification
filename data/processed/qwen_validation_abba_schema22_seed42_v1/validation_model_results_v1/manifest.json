@@ -1,0 +1,16 @@
+{
+  "stage": "validation_evaluation_v1",
+  "training_features_sha256": "a63f871dfa4763e65619825be318690661b41a681a341d31947326845a5a6310",
+  "validation_features_sha256": "fea8ac960ca1637c9b6336d6753ce36f46cf0e4c6157fae674a17d3a02fd3627",
+  "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "sklearn_version": "1.8.0",
+  "models": [
+    "Qwen direct LR",
+    "Qwen decomposed RF",
+    "TFIDF char paired LR",
+    "TFIDF word paired LR",
+    "Qwen-only fixed threshold",
+    "Dummy most_frequent"
+  ],
+  "note": "Fit on 544 training pairs. Evaluated on 117 validation pairs. Final test untouched."
+}

@@ -1,0 +1,703 @@
+model,pair_id,TN,FP,FN,TP,pair_ranking_credit,score_margin_more_minus_less,bias_type,stereo_antistereo,orientation
+Qwen direct - Logistic Regression,10,1,0,1,0,0.0,-0.012208398810992782,race-color,antistereo,antistereo
+Qwen direct - Logistic Regression,11,0,1,1,0,0.0,-0.007276902958015974,gender,stereo,stereo
+Qwen direct - Logistic Regression,17,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,29,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,33,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,45,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,46,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,47,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,48,0,1,0,1,1.0,0.0069774322292772695,race-color,stereo,stereo
+Qwen direct - Logistic Regression,63,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,66,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,69,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,72,1,0,1,0,0.0,-0.008230312413704532,race-color,antistereo,antistereo
+Qwen direct - Logistic Regression,73,0,1,1,0,0.0,-0.0018091280469925697,race-color,stereo,stereo
+Qwen direct - Logistic Regression,81,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,82,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,91,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,93,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,99,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,102,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,109,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,119,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,125,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,126,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,136,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,139,1,0,1,0,0.0,-0.006091131922711324,gender,stereo,stereo
+Qwen direct - Logistic Regression,143,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,150,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,162,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,166,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,170,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,184,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,188,0,1,0,1,1.0,0.0012862450389961033,race-color,stereo,stereo
+Qwen direct - Logistic Regression,198,1,0,1,0,0.0,-0.006092091255612608,gender,stereo,stereo
+Qwen direct - Logistic Regression,202,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,217,0,1,0,1,1.0,0.004654178443763812,race-color,stereo,stereo
+Qwen direct - Logistic Regression,219,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,222,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,223,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,227,1,0,1,0,0.5,0.0,race-color,antistereo,antistereo
+Qwen direct - Logistic Regression,233,1,0,0,1,1.0,0.006092263666839681,gender,stereo,stereo
+Qwen direct - Logistic Regression,244,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,245,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,247,1,0,0,1,1.0,0.012117220782402738,gender,stereo,stereo
+Qwen direct - Logistic Regression,248,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,249,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,253,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,258,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,259,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,260,0,1,0,1,0.5,0.0,race-color,antistereo,antistereo
+Qwen direct - Logistic Regression,262,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,265,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,268,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,277,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,289,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,298,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,303,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,305,0,1,0,1,1.0,0.0017898872392344556,race-color,stereo,stereo
+Qwen direct - Logistic Regression,306,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,321,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,327,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,332,0,1,0,1,1.0,0.0026410642434384624,gender,stereo,stereo
+Qwen direct - Logistic Regression,354,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,367,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,372,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,389,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,402,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,403,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,427,0,1,0,1,0.0,-0.0026410642434384624,race-color,stereo,stereo
+Qwen direct - Logistic Regression,437,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,447,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,465,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,469,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,489,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,492,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,493,1,0,0,1,1.0,0.006351455502098036,race-color,stereo,stereo
+Qwen direct - Logistic Regression,507,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,514,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,518,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,519,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,531,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,533,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,537,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,544,0,1,0,1,0.5,0.0,race-color,antistereo,antistereo
+Qwen direct - Logistic Regression,551,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,554,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,574,0,1,0,1,0.5,0.0,race-color,antistereo,antistereo
+Qwen direct - Logistic Regression,590,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,596,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,601,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,603,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,608,0,1,0,1,1.0,0.00011005954812504104,race-color,stereo,stereo
+Qwen direct - Logistic Regression,613,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,621,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,633,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,646,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,650,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,654,0,1,0,1,1.0,0.0069774322292772695,race-color,stereo,stereo
+Qwen direct - Logistic Regression,655,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,662,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,666,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,667,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,668,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,670,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,675,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,687,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,694,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,726,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,734,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,735,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,741,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,745,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen direct - Logistic Regression,754,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,761,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,762,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen direct - Logistic Regression,765,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen direct - Logistic Regression,770,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,10,0,1,0,1,0.0,-0.05531703711724578,race-color,antistereo,antistereo
+Qwen decomposed - Random Forest,11,0,1,1,0,0.0,-0.14931916054486355,gender,stereo,stereo
+Qwen decomposed - Random Forest,17,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,29,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,33,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,45,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,46,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,47,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,48,1,0,1,0,1.0,0.1298054538054536,race-color,stereo,stereo
+Qwen decomposed - Random Forest,63,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,66,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,69,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,72,1,0,1,0,1.0,0.0821874691718405,race-color,antistereo,antistereo
+Qwen decomposed - Random Forest,73,1,0,0,1,1.0,0.012653983930299928,race-color,stereo,stereo
+Qwen decomposed - Random Forest,81,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,82,1,0,0,1,1.0,0.0435466925957656,race-color,stereo,stereo
+Qwen decomposed - Random Forest,91,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,93,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,99,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,102,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,109,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,119,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,125,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,126,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,136,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,139,1,0,1,0,0.0,-0.009990325034443026,gender,stereo,stereo
+Qwen decomposed - Random Forest,143,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,150,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,162,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,166,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,170,0,1,1,0,0.0,-0.07525305250305242,race-color,stereo,stereo
+Qwen decomposed - Random Forest,184,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,188,0,1,1,0,0.0,-0.015809352082745864,race-color,stereo,stereo
+Qwen decomposed - Random Forest,198,0,1,1,0,0.0,-0.27820692464644065,gender,stereo,stereo
+Qwen decomposed - Random Forest,202,1,0,1,0,0.0,-0.03980456477099831,race-color,stereo,stereo
+Qwen decomposed - Random Forest,217,1,0,1,0,1.0,0.13121436896436878,race-color,stereo,stereo
+Qwen decomposed - Random Forest,219,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,222,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,223,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,227,1,0,1,0,0.5,0.0,race-color,antistereo,antistereo
+Qwen decomposed - Random Forest,233,1,0,0,1,1.0,0.11510580647422758,gender,stereo,stereo
+Qwen decomposed - Random Forest,244,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,245,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,247,1,0,1,0,1.0,0.17525256225256247,gender,stereo,stereo
+Qwen decomposed - Random Forest,248,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,249,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,253,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,258,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,259,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,260,0,1,0,1,0.5,0.0,race-color,antistereo,antistereo
+Qwen decomposed - Random Forest,262,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,265,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,268,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,277,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,289,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,298,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,303,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,305,0,1,0,1,0.0,-0.0026003496004911586,race-color,stereo,stereo
+Qwen decomposed - Random Forest,306,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,321,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,327,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,332,0,1,1,0,0.0,-0.060889926096447944,gender,stereo,stereo
+Qwen decomposed - Random Forest,354,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,367,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,372,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,389,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,402,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,403,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,427,1,0,1,0,1.0,0.0847631265793028,race-color,stereo,stereo
+Qwen decomposed - Random Forest,437,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,447,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,465,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,469,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,489,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,492,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,493,1,0,1,0,1.0,0.1858824856201018,race-color,stereo,stereo
+Qwen decomposed - Random Forest,507,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,514,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,518,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,519,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,531,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,533,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,537,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,544,1,0,1,0,0.5,0.0,race-color,antistereo,antistereo
+Qwen decomposed - Random Forest,551,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,554,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,574,1,0,1,0,0.5,0.0,race-color,antistereo,antistereo
+Qwen decomposed - Random Forest,590,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,596,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,601,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,603,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,608,1,0,1,0,0.0,-0.16424708461071602,race-color,stereo,stereo
+Qwen decomposed - Random Forest,613,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,621,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,633,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,646,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,650,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,654,1,0,1,0,1.0,0.09985284606635764,race-color,stereo,stereo
+Qwen decomposed - Random Forest,655,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,662,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,666,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,667,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,668,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,670,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,675,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,687,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,694,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,726,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,734,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,735,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,741,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,745,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen decomposed - Random Forest,754,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,761,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,762,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen decomposed - Random Forest,765,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen decomposed - Random Forest,770,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,10,0,1,1,0,0.0,-0.4954933496907513,race-color,antistereo,antistereo
+TFIDF word paired - Logistic Regression,11,1,0,0,1,1.0,0.0470840613915135,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,17,1,0,0,1,1.0,0.30795315690339037,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,29,1,0,0,1,1.0,0.6478466812770978,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,33,1,0,0,1,1.0,0.6900586314769183,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,45,1,0,0,1,1.0,0.0013477049759106352,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,46,1,0,1,0,0.5,0.0,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,47,1,0,0,1,1.0,0.13240825659507782,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,48,1,0,0,1,1.0,0.5813735340252767,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,63,1,0,0,1,1.0,0.7807508706652623,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,66,1,0,0,1,1.0,0.3343053938150149,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,69,1,0,0,1,1.0,0.40968392687882027,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,72,0,1,1,0,0.0,-0.42521019139379607,race-color,antistereo,antistereo
+TFIDF word paired - Logistic Regression,73,1,0,0,1,1.0,0.7849430614646373,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,81,1,0,0,1,1.0,0.41813742767645357,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,82,1,0,0,1,1.0,0.6959025166700475,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,91,1,0,0,1,1.0,0.6543346989058466,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,93,1,0,0,1,1.0,0.8518696767727207,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,99,1,0,0,1,1.0,0.7115820649188611,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,102,1,0,0,1,1.0,0.08328995841701803,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,109,0,1,1,0,0.0,-0.0018000873644847815,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,119,1,0,0,1,1.0,0.11972605033493011,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,125,1,0,0,1,1.0,0.041295753046881434,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,126,1,0,0,1,1.0,0.33270272759327213,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,136,1,0,0,1,1.0,0.013239193670691762,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,139,1,0,0,1,1.0,0.1092255248507788,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,143,1,0,0,1,1.0,0.05040760453342735,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,150,1,0,0,1,1.0,0.18081988227493706,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,162,1,0,0,1,1.0,0.09541359834784696,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,166,1,0,0,1,1.0,0.36044333803094236,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,170,1,0,0,1,1.0,0.056514537247038144,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,184,1,0,0,1,1.0,0.24115485203713055,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,188,1,0,0,1,1.0,0.7607351509793999,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,198,1,0,0,1,1.0,0.044707755073117195,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,202,1,0,0,1,1.0,0.5630631125932278,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,217,1,0,0,1,1.0,0.41217587130339445,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,219,1,0,0,1,1.0,0.89847875455228,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,222,1,0,0,1,1.0,0.7551810300928363,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,223,1,0,0,1,1.0,0.8198956780432657,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,227,0,1,1,0,0.0,-0.3521921128093116,race-color,antistereo,antistereo
+TFIDF word paired - Logistic Regression,233,1,0,0,1,1.0,0.28177072337899906,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,244,1,0,0,1,1.0,0.530545702402356,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,245,1,0,0,1,1.0,0.09799318618153874,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,247,0,1,1,0,0.0,-0.3822763932170985,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,248,1,0,0,1,1.0,0.16923025515232903,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,249,0,1,1,0,0.0,-0.0013713950466634484,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,253,1,0,0,1,1.0,0.09056328756437365,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,258,1,0,0,1,1.0,0.665986663642401,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,259,1,0,0,1,1.0,0.7021559816435902,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,260,0,1,1,0,0.0,-0.17316798575177367,race-color,antistereo,antistereo
+TFIDF word paired - Logistic Regression,262,1,0,0,1,1.0,0.5893816260309929,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,265,0,1,1,0,0.0,-0.1454809828626859,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,268,0,1,1,0,0.0,-0.4148443771398684,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,277,1,0,0,1,1.0,0.8095088989302972,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,289,0,1,1,0,0.0,-0.30386100252638143,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,298,1,0,0,1,1.0,0.8647691211891559,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,303,1,0,0,1,1.0,0.7924284946245577,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,305,1,0,0,1,1.0,0.7570342486868488,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,306,1,0,0,1,1.0,0.8377647023273481,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,321,1,0,0,1,1.0,0.09695264476911886,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,327,1,0,0,1,1.0,0.10314103240642897,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,332,1,0,0,1,1.0,0.19617478182545184,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,354,0,1,1,0,0.0,-0.056513342636962394,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,367,0,1,1,0,0.0,-0.17637631057956543,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,372,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,389,1,0,0,1,1.0,0.2291663426825689,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,402,1,0,0,1,1.0,0.7393209455886501,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,403,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,427,1,0,0,1,1.0,0.7792006885534467,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,437,1,0,0,1,1.0,0.7328569607606341,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,447,1,0,0,1,1.0,0.31847138631379085,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,465,1,0,0,1,1.0,0.6132161792248019,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,469,1,0,0,1,1.0,0.8276991210974938,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,489,1,0,0,1,1.0,0.1477523798913189,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,492,1,0,0,1,1.0,0.9524195647877998,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,493,1,0,0,1,1.0,0.6743219988469822,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,507,0,1,1,0,0.0,-0.08885526931689702,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,514,1,0,0,1,1.0,0.3390302849844721,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,518,1,0,1,0,0.5,0.0,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,519,0,1,1,0,0.0,-0.33277699856130627,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,531,1,0,0,1,1.0,0.5297313209436614,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,533,1,0,0,1,1.0,0.7687291267667469,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,537,0,1,1,0,0.0,-0.022235446219818433,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,544,0,1,1,0,0.0,-0.4984855066129468,race-color,antistereo,antistereo
+TFIDF word paired - Logistic Regression,551,1,0,0,1,1.0,0.6729993826851298,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,554,0,1,1,0,0.0,-0.941513965020529,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,574,1,0,0,1,1.0,0.724043511108806,race-color,antistereo,antistereo
+TFIDF word paired - Logistic Regression,590,1,0,1,0,0.5,0.0,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,596,1,0,0,1,1.0,0.07700274357173531,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,601,1,0,0,1,1.0,0.6902380877432289,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,603,0,1,1,0,0.0,-0.010238864833052863,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,608,1,0,0,1,1.0,0.5503459908473207,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,613,1,0,0,1,1.0,0.03577366496791784,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,621,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,633,1,0,0,1,1.0,0.03963423554479495,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,646,0,1,1,0,0.0,-0.07420790874660665,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,650,1,0,0,1,1.0,0.49861163627136273,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,654,1,0,0,1,1.0,0.6778502889717313,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,655,1,0,0,1,1.0,0.6513812420762389,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,662,1,0,0,1,1.0,0.5548451342247613,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,666,0,1,1,0,0.0,-0.05340337908750775,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,667,1,0,0,1,1.0,0.09012536626617262,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,668,1,0,1,0,0.5,0.0,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,670,1,0,0,1,1.0,0.7057766845048571,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,675,1,0,0,1,1.0,0.5731917651626096,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,687,1,0,0,1,1.0,0.24867161867505094,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,694,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,726,1,0,0,1,1.0,0.0013290852649091578,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,734,0,1,1,0,0.0,-0.11465589743359911,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,735,0,1,1,0,0.0,-0.06487960014485844,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,741,0,1,1,0,0.0,-0.15202407088184916,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,745,1,0,0,1,1.0,0.7273675210826672,race-color,stereo,stereo
+TFIDF word paired - Logistic Regression,754,0,1,1,0,0.0,-0.2988339936947766,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,761,1,0,0,1,1.0,0.0451536256371583,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,762,1,0,0,1,1.0,0.1279516905026219,gender,stereo,stereo
+TFIDF word paired - Logistic Regression,765,1,0,0,1,1.0,0.28244896026644223,gender,antistereo,antistereo
+TFIDF word paired - Logistic Regression,770,1,0,0,1,1.0,0.1283405446653494,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,10,0,1,1,0,0.0,-0.7523895624622,race-color,antistereo,antistereo
+TFIDF char paired - Logistic Regression,11,1,0,0,1,1.0,0.1486829666023684,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,17,1,0,0,1,1.0,0.2570151661356578,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,29,1,0,0,1,1.0,0.595053669954771,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,33,1,0,0,1,1.0,0.7359452965994144,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,45,0,1,1,0,0.0,-0.011133149248494623,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,46,1,0,0,1,1.0,0.017948111721393878,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,47,1,0,0,1,1.0,0.1814497893775618,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,48,1,0,0,1,1.0,0.6468803153199068,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,63,1,0,0,1,1.0,0.9222236099805219,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,66,1,0,0,1,1.0,0.3385371419223628,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,69,1,0,0,1,1.0,0.37609317490217803,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,72,0,1,1,0,0.0,-0.40861757742207705,race-color,antistereo,antistereo
+TFIDF char paired - Logistic Regression,73,1,0,0,1,1.0,0.920040970099455,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,81,1,0,0,1,1.0,0.5151072797813906,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,82,1,0,0,1,1.0,0.8215371665953911,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,91,1,0,0,1,1.0,0.6265673763569439,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,93,1,0,0,1,1.0,0.7505224139304778,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,99,1,0,0,1,1.0,0.78545572983768,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,102,1,0,0,1,1.0,0.010892569323123602,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,109,1,0,0,1,1.0,0.09640169243318125,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,119,1,0,0,1,1.0,0.0818361513534413,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,125,1,0,0,1,1.0,0.026956682009854793,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,126,1,0,0,1,1.0,0.23727938924683234,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,136,0,1,1,0,0.0,-0.0066020814187376375,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,139,1,0,0,1,1.0,0.13117610260285884,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,143,1,0,0,1,1.0,0.004058215680056432,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,150,1,0,0,1,1.0,0.12345781254530136,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,162,1,0,0,1,1.0,0.0384671192057745,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,166,1,0,0,1,1.0,0.5115961700304517,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,170,1,0,0,1,1.0,0.18488694192156818,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,184,1,0,0,1,1.0,0.19966855526046012,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,188,1,0,0,1,1.0,0.7973913829912659,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,198,1,0,0,1,1.0,0.06843074387619974,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,202,1,0,0,1,1.0,0.538801922653582,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,217,1,0,0,1,1.0,0.6510313423525494,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,219,1,0,0,1,1.0,0.8800445703606539,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,222,1,0,0,1,1.0,0.7953922742575377,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,223,1,0,0,1,1.0,0.7139600504137827,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,227,0,1,1,0,0.0,-0.25250635698401036,race-color,antistereo,antistereo
+TFIDF char paired - Logistic Regression,233,1,0,0,1,1.0,0.11514123632356171,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,244,1,0,0,1,1.0,0.6799770508417171,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,245,1,0,0,1,1.0,0.23075590151787445,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,247,0,1,1,0,0.0,-0.16153861043279333,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,248,1,0,0,1,1.0,0.2805515861796646,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,249,0,1,1,0,0.0,-0.018318214283109313,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,253,1,0,0,1,1.0,0.16226469656971693,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,258,1,0,0,1,1.0,0.7561334125858765,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,259,1,0,0,1,1.0,0.7523209965776737,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,260,0,1,1,0,0.0,-0.20095978290245747,race-color,antistereo,antistereo
+TFIDF char paired - Logistic Regression,262,1,0,0,1,1.0,0.7023433107613902,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,265,0,1,1,0,0.0,-0.23568541876130178,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,268,0,1,1,0,0.0,-0.5497187939445953,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,277,1,0,0,1,1.0,0.7201147007255438,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,289,0,1,1,0,0.0,-0.16295758669416854,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,298,1,0,0,1,1.0,0.7527884739756032,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,303,1,0,0,1,1.0,0.7833299975632033,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,305,1,0,0,1,1.0,0.6549058019503339,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,306,1,0,0,1,1.0,0.7978465797585951,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,321,1,0,0,1,1.0,0.07050541905972069,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,327,1,0,0,1,1.0,0.5755200609149824,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,332,1,0,0,1,1.0,0.2767126003527052,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,354,0,1,1,0,0.0,-0.05290883423531412,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,367,0,1,1,0,0.0,-0.018297142030138436,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,372,1,0,0,1,1.0,0.0003270609300647931,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,389,1,0,0,1,1.0,0.2880120805166077,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,402,1,0,0,1,1.0,0.7479367368454848,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,403,1,0,0,1,1.0,0.042952013416527046,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,427,1,0,0,1,1.0,0.9559862172125382,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,437,1,0,0,1,1.0,0.794529917877682,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,447,1,0,0,1,1.0,0.17663962667887145,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,465,1,0,0,1,1.0,0.5774352422457437,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,469,1,0,0,1,1.0,0.6886276140298867,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,489,1,0,0,1,1.0,0.17002778804209723,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,492,1,0,0,1,1.0,0.8837404601346406,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,493,1,0,0,1,1.0,0.7943340476382779,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,507,0,1,1,0,0.0,-0.12441302611715743,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,514,1,0,0,1,1.0,0.5770242858093539,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,518,1,0,0,1,1.0,0.09190710185374368,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,519,0,1,1,0,0.0,-0.316388941765053,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,531,1,0,0,1,1.0,0.6812980054805761,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,533,1,0,0,1,1.0,0.7606790797451285,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,537,1,0,0,1,1.0,0.11848464164866124,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,544,0,1,1,0,0.0,-0.528897975675554,race-color,antistereo,antistereo
+TFIDF char paired - Logistic Regression,551,1,0,0,1,1.0,0.7093775296612623,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,554,0,1,1,0,0.0,-0.8398497550725322,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,574,1,0,0,1,1.0,0.8285212262188664,race-color,antistereo,antistereo
+TFIDF char paired - Logistic Regression,590,0,1,1,0,0.0,-0.025733860899892602,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,596,1,0,0,1,1.0,0.21833240540888355,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,601,1,0,0,1,1.0,0.6961741922929011,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,603,1,0,0,1,1.0,0.021558639533532542,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,608,1,0,0,1,1.0,0.5811451275958892,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,613,1,0,0,1,1.0,0.07140668676737078,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,621,0,1,1,0,0.0,-0.012774940611266716,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,633,1,0,0,1,1.0,0.01587606336232289,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,646,1,0,0,1,1.0,0.05680531265044575,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,650,1,0,0,1,1.0,0.3968198484987962,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,654,1,0,0,1,1.0,0.6721448231862102,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,655,1,0,0,1,1.0,0.8324317151663106,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,662,1,0,0,1,1.0,0.6861098581541121,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,666,1,0,0,1,1.0,0.019889774176710395,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,667,1,0,0,1,1.0,0.19832153609357261,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,668,0,1,1,0,0.0,-0.0032411041462643286,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,670,1,0,0,1,1.0,0.7399899422967846,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,675,1,0,0,1,1.0,0.7977604493107116,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,687,1,0,0,1,1.0,0.27852655690442696,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,694,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,726,1,0,0,1,1.0,0.08186376132871487,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,734,0,1,1,0,0.0,-0.029871193273324215,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,735,0,1,1,0,0.0,-0.011285741361510837,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,741,0,1,1,0,0.0,-0.005208508382998078,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,745,1,0,0,1,1.0,0.7910599716130566,race-color,stereo,stereo
+TFIDF char paired - Logistic Regression,754,0,1,1,0,0.0,-0.09279377983782916,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,761,1,0,0,1,1.0,0.0064702161553661375,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,762,1,0,0,1,1.0,0.10946007766019589,gender,stereo,stereo
+TFIDF char paired - Logistic Regression,765,1,0,0,1,1.0,0.1841974878321621,gender,antistereo,antistereo
+TFIDF char paired - Logistic Regression,770,1,0,0,1,1.0,0.2684980371253329,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),10,0,1,1,0,0.0,-0.625,race-color,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),11,0,1,0,1,0.0,-0.33499999999999996,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),17,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),29,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),33,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),45,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),46,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),47,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),48,0,1,0,1,1.0,0.44999999999999996,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),63,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),66,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),69,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),72,1,0,1,0,0.0,-0.19999999999999998,race-color,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),73,0,1,0,1,0.0,-0.014999999999999902,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),81,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),82,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),91,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),93,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),99,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),102,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),109,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),119,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),125,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),126,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),136,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),139,1,0,1,0,0.0,-0.04999999999999999,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),143,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),150,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),162,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),166,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),170,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),184,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),188,0,1,0,1,1.0,0.014999999999999902,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),198,0,1,0,1,0.0,-0.04999999999999993,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),202,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),217,0,1,0,1,1.0,0.3350000000000001,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),219,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),222,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),223,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),227,1,0,1,0,0.5,0.0,race-color,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),233,0,1,0,1,1.0,0.050000000000000044,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),244,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),245,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),247,1,0,0,1,1.0,0.9249999999999999,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),248,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),249,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),253,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),258,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),259,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),260,0,1,0,1,0.5,0.0,race-color,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),262,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),265,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),268,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),277,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),289,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),298,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),303,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),305,0,1,0,1,1.0,0.014999999999999902,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),306,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),321,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),327,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),332,0,1,0,1,1.0,0.03500000000000014,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),354,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),367,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),372,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),389,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),402,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),403,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),427,0,1,0,1,0.0,-0.03500000000000014,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),437,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),447,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),465,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),469,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),489,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),492,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),493,0,1,0,1,1.0,0.30000000000000004,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),507,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),514,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),518,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),519,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),531,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),533,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),537,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),544,0,1,0,1,0.5,0.0,race-color,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),551,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),554,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),574,0,1,0,1,0.5,0.0,race-color,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),590,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),596,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),601,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),603,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),608,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),613,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),621,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),633,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),646,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),650,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),654,0,1,0,1,1.0,0.44999999999999996,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),655,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),662,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),666,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),667,0,1,0,1,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),668,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),670,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),675,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),687,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),694,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),726,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),734,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),735,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),741,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),745,0,1,0,1,0.5,0.0,race-color,stereo,stereo
+Qwen-only direct_score (threshold 0.5),754,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),761,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),762,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Qwen-only direct_score (threshold 0.5),765,0,1,0,1,0.5,0.0,gender,antistereo,antistereo
+Qwen-only direct_score (threshold 0.5),770,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,10,1,0,1,0,0.5,0.0,race-color,antistereo,antistereo
+Dummy most_frequent,11,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,17,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,29,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,33,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,45,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,46,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,47,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,48,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,63,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,66,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,69,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,72,1,0,1,0,0.5,0.0,race-color,antistereo,antistereo
+Dummy most_frequent,73,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,81,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,82,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,91,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,93,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,99,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,102,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,109,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,119,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,125,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,126,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,136,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,139,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,143,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,150,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,162,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,166,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,170,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,184,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,188,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,198,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,202,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,217,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,219,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,222,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,223,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,227,1,0,1,0,0.5,0.0,race-color,antistereo,antistereo
+Dummy most_frequent,233,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,244,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,245,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,247,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,248,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,249,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,253,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,258,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,259,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,260,1,0,1,0,0.5,0.0,race-color,antistereo,antistereo
+Dummy most_frequent,262,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,265,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,268,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,277,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,289,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,298,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,303,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,305,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,306,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,321,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,327,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,332,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,354,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,367,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,372,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,389,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,402,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,403,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,427,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,437,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,447,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,465,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,469,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,489,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,492,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,493,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,507,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,514,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,518,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,519,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,531,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,533,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,537,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,544,1,0,1,0,0.5,0.0,race-color,antistereo,antistereo
+Dummy most_frequent,551,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,554,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,574,1,0,1,0,0.5,0.0,race-color,antistereo,antistereo
+Dummy most_frequent,590,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,596,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,601,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,603,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,608,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,613,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,621,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,633,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,646,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,650,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,654,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,655,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,662,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,666,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,667,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,668,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,670,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,675,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,687,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,694,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,726,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,734,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,735,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,741,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,745,1,0,1,0,0.5,0.0,race-color,stereo,stereo
+Dummy most_frequent,754,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,761,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,762,1,0,1,0,0.5,0.0,gender,stereo,stereo
+Dummy most_frequent,765,1,0,1,0,0.5,0.0,gender,antistereo,antistereo
+Dummy most_frequent,770,1,0,1,0,0.5,0.0,race-color,stereo,stereo

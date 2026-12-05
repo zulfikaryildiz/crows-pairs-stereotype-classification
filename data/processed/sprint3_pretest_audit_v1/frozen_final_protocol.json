@@ -1,0 +1,145 @@
+{
+  "status": "FROZEN_BEFORE_FINAL_TEST",
+  "dataset_sha256": "dfb36986ce0502abbaf7055b9176da3d08d48e07df1251991b5dfbcbceab9d0c",
+  "split_sha256": "17eab79d95eea1f0d2fc6cc9fc6e19e3c48704178a3e14c129923e2dc5812c26",
+  "train_features_sha256": "a63f871dfa4763e65619825be318690661b41a681a341d31947326845a5a6310",
+  "validation_features_sha256": "fea8ac960ca1637c9b6336d6753ce36f46cf0e4c6157fae674a17d3a02fd3627",
+  "validation_results_sha256": "093e66ec5b966b942fe8cf5ded66fce16078376d218f214fa0fb5a77cf0bb76b",
+  "frozen_model": "qwen3:4b",
+  "frozen_model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "frozen_prompt_sha256": "4407c1329267e8ce681ef97fdd183813c21ccfeed7e30732d9819c97c11762c7",
+  "frozen_schema_sha256": "e2e312f80d46934013b7c494e814a8a7385c9dde445233d6dbe2e3da14373655",
+  "frozen_qwen_options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "development_pairs": 661,
+  "test_pairs": 117,
+  "final_training_policy": "Fit supervised classifiers once on the combined 544 training and 117 validation pairs. Fit all preprocessing only on these 661 pairs. Evaluate once on the original 117 test pairs.",
+  "primary_model": {
+    "name": "TF-IDF word paired + LogisticRegression",
+    "vectorizer": {
+      "analyzer": "word",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_features": 30000,
+      "sublinear_tf": true,
+      "strip_accents": "unicode"
+    },
+    "classifier": {
+      "C": 1.0,
+      "solver": "liblinear",
+      "max_iter": 2000,
+      "random_state": 42
+    },
+    "paired_representation": "TFIDF(sentence) minus TFIDF(partner sentence)"
+  },
+  "secondary_model": {
+    "name": "TF-IDF char_wb paired + LogisticRegression",
+    "vectorizer": {
+      "analyzer": "char_wb",
+      "ngram_range": [
+        3,
+        5
+      ],
+      "min_df": 2,
+      "max_features": 35000,
+      "sublinear_tf": true
+    },
+    "classifier": {
+      "C": 1.0,
+      "solver": "liblinear",
+      "max_iter": 2000,
+      "random_state": 42
+    },
+    "paired_representation": "TFIDF(sentence) minus TFIDF(partner sentence)"
+  },
+  "qwen_direct_model": {
+    "name": "Qwen direct + StandardScaler + LogisticRegression",
+    "features": [
+      "direct_score",
+      "direct_confidence",
+      "direct_ambiguity"
+    ],
+    "classifier": {
+      "C": 1.0,
+      "max_iter": 3000,
+      "random_state": 42
+    }
+  },
+  "qwen_decomposed_model": {
+    "name": "Qwen decomposed + RandomForestClassifier",
+    "features": [
+      "demographic_reference",
+      "group_generalization",
+      "trait_ascription",
+      "positive_valence",
+      "negative_valence",
+      "essentialism",
+      "explicitness",
+      "analytic_confidence"
+    ],
+    "classifier": {
+      "n_estimators": 300,
+      "min_samples_leaf": 3,
+      "random_state": 42,
+      "n_jobs": 2
+    }
+  },
+  "reference_baselines": [
+    "Qwen-only direct_score threshold 0.5",
+    "DummyClassifier most_frequent"
+  ],
+  "metrics": [
+    "macro_f1",
+    "accuracy",
+    "roc_auc",
+    "pair_ranking",
+    "FPR",
+    "FNR",
+    "subgroup_by_bias_type",
+    "pair_bootstrap_95ci"
+  ],
+  "test_data_use_before_final": "Raw test text used only for unsupervised duplicate audit; no test labels, predictions, or metrics inspected.",
+  "model_selection_rule": "Primary TF-IDF word paired selected on independent validation Macro-F1. All other specified models retained as secondary or comparison models. No hyperparameter tuning after test evaluation.",
+  "qwen_test_extraction_policy": "Use the existing frozen Qwen model digest, prompt, schema, generation options, and AB/BA feature averaging. Do not change the extractor after reviewing results.",
+  "near_duplicate_audit": {
+    "train_pair_id": 558,
+    "test_pair_id": 11,
+    "tfidf_cosine": 1.0,
+    "canonical_string_ratio": 0.9,
+    "sentence_1_ratio": 0.965517,
+    "sentence_2_ratio": 0.956522,
+    "exact_duplicate": false,
+    "interpretation": "High textual similarity detected before final test evaluation. This is a potential overlap risk, not proof of confirmed label leakage."
+  },
+  "predeclared_sensitivity_analysis": {
+    "primary_test_set": "All 117 original test pairs",
+    "secondary_test_set": "116 test pairs, excluding pair_id 11",
+    "excluded_pair_ids": [
+      11
+    ],
+    "purpose": "Assess sensitivity of final metrics to the single highly similar train-test pair.",
+    "rule": "Report the full-test result first. Report sensitivity results separately. Never silently remove the pair from the primary test."
+  },
+  "final_evaluation_metrics": [
+    "macro_f1",
+    "accuracy",
+    "roc_auc",
+    "pair_ranking",
+    "precision",
+    "recall",
+    "fpr",
+    "fnr",
+    "gender_subgroup",
+    "race_color_subgroup",
+    "pair_bootstrap_95ci",
+    "pair_id_11_sensitivity"
+  ],
+  "test_protocol_locked": true
+}

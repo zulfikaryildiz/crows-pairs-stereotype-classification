@@ -1,0 +1,49 @@
+
+SPRINT 4 - MVP DECISION
+
+MVP READY:
+Yes, for pairwise CrowS-Pairs benchmark analysis
+and answering the defined thesis research questions.
+
+NOT PRODUCTION READY:
+The models are not validated for unrestricted,
+standalone stereotype detection.
+
+PRIMARY MODEL:
+TF-IDF word paired + Logistic Regression.
+
+SECONDARY MODEL:
+TF-IDF character paired + Logistic Regression.
+This model had the highest observed frozen test score.
+
+QWEN COMPARISONS:
+Retained as scientifically informative negative results.
+
+SPRINT 4 PERFORMANCE IMPROVEMENT:
+No new hyperparameter optimization was carried out
+after Sprint 3. No new independent performance
+improvement can therefore be claimed.
+
+GENERALIZATION:
+Evaluate the original CV folds, in-fold vs OOF gaps,
+validation results and frozen test results.
+
+DATA QUALITY:
+Pair-level splits remain fixed.
+One highly similar train/test pair was documented.
+The predeclared pair-11 sensitivity analysis was run.
+
+REMAINING LIMITATIONS:
+Qwen feature collapse, lexical shortcut sensitivity,
+unequal subgroup sizes, benchmark construct validity,
+and generalization beyond CrowS-Pairs.
+
+NEXT PRIORITIES:
+Qualitative error analysis, interpretation,
+documentation, reproducibility and thesis writing.
+
+COMPUTATIONAL COST:
+Training extraction 20.81 hours.
+Final test extraction 4.26 hours.
+Full validation runtime not precisely logged.
+No exact cumulative runtime should be claimed.

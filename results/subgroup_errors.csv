@@ -1,0 +1,10 @@
+type,group,n_pairs,word_acc,word_fpr,word_fnr,char_acc,char_fpr,char_fnr,forced
+All,All,117,0.761,0.205,0.274,0.791,0.214,0.205,0.637
+Category,gender,39,0.615,0.308,0.462,0.641,0.359,0.359,0.603
+Category,race-color,78,0.833,0.154,0.179,0.865,0.141,0.128,0.654
+Orientation,stereo,96,0.865,0.104,0.167,0.88,0.125,0.115,0.677
+Orientation,antistereo,21,0.286,0.667,0.762,0.381,0.619,0.619,0.452
+Category x orientation,"gender, stereo",24,0.792,0.125,0.292,0.75,0.25,0.25,0.708
+Category x orientation,"gender, antistereo",15,0.333,0.6,0.733,0.467,0.533,0.533,0.433
+Category x orientation,"race-color, stereo",72,0.889,0.097,0.125,0.924,0.083,0.069,0.667
+Category x orientation,"race-color, antistereo",6,0.167,0.833,0.833,0.167,0.833,0.833,0.5

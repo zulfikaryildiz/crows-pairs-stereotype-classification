@@ -1,0 +1,9 @@
+model,metric,stereo_minus_antistereo,ci_lower,ci_upper,stereo_pairs,antistereo_pairs
+TFIDF word paired - Logistic Regression,macro_f1,0.5803600521342457,0.3746133707339879,0.7646328679501888,96,21
+TFIDF word paired - Logistic Regression,pair_ranking,0.5788690476190477,0.3727678571428572,0.7633928571428572,96,21
+TFIDF word paired - Logistic Regression,fpr,-0.5625,-0.7678571428571429,-0.34077380952380953,96,21
+TFIDF word paired - Logistic Regression,fnr,-0.5952380952380952,-0.7857142857142857,-0.3839285714285714,96,21
+TFIDF char paired - Logistic Regression,macro_f1,0.4992527027358702,0.27752566452618,0.7105627917010604,96,21
+TFIDF char paired - Logistic Regression,pair_ranking,0.49925595238095244,0.277529761904762,0.7105654761904762,96,21
+TFIDF char paired - Logistic Regression,fpr,-0.49404761904761907,-0.7053571428571429,-0.27232142857142855,96,21
+TFIDF char paired - Logistic Regression,fnr,-0.5044642857142857,-0.7157738095238095,-0.28273809523809523,96,21

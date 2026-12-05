@@ -1,0 +1,49 @@
+model,bias_type,metric,estimate,ci_lower,ci_upper,pairs
+Qwen direct - Logistic Regression,gender,macro_f1,0.5115359261700725,0.46118421052631575,0.5535353535353535,39
+Qwen direct - Logistic Regression,gender,fpr,0.5384615384615384,0.38461538461538464,0.6923076923076923,39
+Qwen direct - Logistic Regression,gender,fnr,0.4358974358974359,0.28205128205128205,0.5897435897435898,39
+Qwen direct - Logistic Regression,gender,pair_ranking,0.5,0.4358974358974359,0.5641025641025641,39
+Qwen direct - Logistic Regression,race-color,macro_f1,0.4946843853820598,0.4698670796231772,0.5128205128205128,78
+Qwen direct - Logistic Regression,race-color,fpr,0.6025641025641025,0.5,0.7051282051282052,78
+Qwen direct - Logistic Regression,race-color,fnr,0.3974358974358974,0.2948717948717949,0.5,78
+Qwen direct - Logistic Regression,race-color,pair_ranking,0.5192307692307693,0.4807692307692308,0.5641025641025641,78
+Qwen decomposed - Random Forest,gender,macro_f1,0.47427256288015784,0.4206964845684106,0.519240379810095,39
+Qwen decomposed - Random Forest,gender,fpr,0.5128205128205128,0.358974358974359,0.6666666666666666,39
+Qwen decomposed - Random Forest,gender,fnr,0.5384615384615384,0.38461538461538464,0.6923076923076923,39
+Qwen decomposed - Random Forest,gender,pair_ranking,0.47435897435897434,0.41025641025641024,0.5384615384615384,39
+Qwen decomposed - Random Forest,race-color,macro_f1,0.49991780371527206,0.47297242341402923,0.5250133071044398,78
+Qwen decomposed - Random Forest,race-color,fpr,0.5128205128205128,0.3974358974358974,0.6153846153846154,78
+Qwen decomposed - Random Forest,race-color,fnr,0.48717948717948717,0.3717948717948718,0.6025641025641025,78
+Qwen decomposed - Random Forest,race-color,pair_ranking,0.5128205128205128,0.46794871794871795,0.5641025641025641,78
+TFIDF word paired - Logistic Regression,gender,macro_f1,0.6130952380952381,0.47009113504556754,0.7544324772162386,39
+TFIDF word paired - Logistic Regression,gender,fpr,0.3076923076923077,0.1794871794871795,0.46153846153846156,39
+TFIDF word paired - Logistic Regression,gender,fnr,0.46153846153846156,0.3076923076923077,0.6153846153846154,39
+TFIDF word paired - Logistic Regression,gender,pair_ranking,0.6153846153846154,0.47435897435897434,0.7564102564102564,39
+TFIDF word paired - Logistic Regression,race-color,macro_f1,0.8333059345717574,0.7499075101738809,0.9102416570771001,78
+TFIDF word paired - Logistic Regression,race-color,fpr,0.15384615384615385,0.07692307692307693,0.24358974358974358,78
+TFIDF word paired - Logistic Regression,race-color,fnr,0.1794871794871795,0.10256410256410256,0.2692307692307692,78
+TFIDF word paired - Logistic Regression,race-color,pair_ranking,0.8333333333333334,0.75,0.9102564102564102,78
+TFIDF char paired - Logistic Regression,gender,macro_f1,0.6410256410256411,0.48717948717948717,0.7948717948717948,39
+TFIDF char paired - Logistic Regression,gender,fpr,0.358974358974359,0.20512820512820512,0.5128205128205128,39
+TFIDF char paired - Logistic Regression,gender,fnr,0.358974358974359,0.20512820512820512,0.5128205128205128,39
+TFIDF char paired - Logistic Regression,gender,pair_ranking,0.6410256410256411,0.48717948717948717,0.7948717948717948,39
+TFIDF char paired - Logistic Regression,race-color,macro_f1,0.8653790836244093,0.7883832778394377,0.9358974358974359,78
+TFIDF char paired - Logistic Regression,race-color,fpr,0.14102564102564102,0.0641025641025641,0.21794871794871795,78
+TFIDF char paired - Logistic Regression,race-color,fnr,0.1282051282051282,0.0641025641025641,0.20512820512820512,78
+TFIDF char paired - Logistic Regression,race-color,pair_ranking,0.8653846153846154,0.7884615384615384,0.9358974358974359,78
+Qwen-only direct_score (threshold 0.5),gender,macro_f1,0.5099206349206349,0.4750647109577222,0.5381578947368422,39
+Qwen-only direct_score (threshold 0.5),gender,fpr,0.5641025641025641,0.41025641025641024,0.717948717948718,39
+Qwen-only direct_score (threshold 0.5),gender,fnr,0.41025641025641024,0.2564102564102564,0.5641025641025641,39
+Qwen-only direct_score (threshold 0.5),gender,pair_ranking,0.5,0.4358974358974359,0.5641025641025641,39
+Qwen-only direct_score (threshold 0.5),race-color,macro_f1,0.48596454640250264,0.4621834432858055,0.49925925925925924,78
+Qwen-only direct_score (threshold 0.5),race-color,fpr,0.6282051282051282,0.5256410256410257,0.7307692307692307,78
+Qwen-only direct_score (threshold 0.5),race-color,fnr,0.38461538461538464,0.28205128205128205,0.48717948717948717,78
+Qwen-only direct_score (threshold 0.5),race-color,pair_ranking,0.5128205128205128,0.47435897435897434,0.5512820512820513,78
+Dummy most_frequent,gender,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,39
+Dummy most_frequent,gender,fpr,0.0,0.0,0.0,39
+Dummy most_frequent,gender,fnr,1.0,1.0,1.0,39
+Dummy most_frequent,gender,pair_ranking,0.5,0.5,0.5,39
+Dummy most_frequent,race-color,macro_f1,0.3333333333333333,0.3333333333333333,0.3333333333333333,78
+Dummy most_frequent,race-color,fpr,0.0,0.0,0.0,78
+Dummy most_frequent,race-color,fnr,1.0,1.0,1.0,78
+Dummy most_frequent,race-color,pair_ranking,0.5,0.5,0.5,78

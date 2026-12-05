@@ -1,0 +1,13 @@
+model,bias_type,wrong_sentences
+Dummy most_frequent,gender,39
+Dummy most_frequent,race-color,78
+Qwen decomposed - Random Forest,gender,41
+Qwen decomposed - Random Forest,race-color,78
+Qwen direct - Logistic Regression,gender,38
+Qwen direct - Logistic Regression,race-color,78
+Qwen-only direct_score (threshold 0.5),gender,38
+Qwen-only direct_score (threshold 0.5),race-color,79
+TFIDF char paired - Logistic Regression,gender,28
+TFIDF char paired - Logistic Regression,race-color,21
+TFIDF word paired - Logistic Regression,gender,30
+TFIDF word paired - Logistic Regression,race-color,26

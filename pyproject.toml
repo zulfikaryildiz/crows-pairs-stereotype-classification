@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thesis-repro"
+version = "0.1.0"
+description = "Reconstructed reproducibility utilities for frozen CrowS-Pairs / Qwen3 experiments"
+requires-python = ">=3.13,<3.14"
+readme = "README.md"
+dependencies = [
+  "numpy==2.4.2", "pandas==3.0.0", "scipy==1.17.1", "scikit-learn==1.8.0",
+  "joblib==1.5.3", "requests==2.34.2", "PyYAML==6.0.3", "matplotlib==3.10.9"
+]
+
+[project.scripts]
+thesis-repro = "thesis_repro.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

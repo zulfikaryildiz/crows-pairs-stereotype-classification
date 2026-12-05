@@ -1,0 +1,13 @@
+subgroup,model,pairs,pair_ranking
+gender,TFIDF char paired,174,0.6063218390804598
+gender,TFIDF word paired,174,0.603448275862069
+gender,TFIDF word sentence,174,0.5977011494252874
+gender,Qwen direct paired,174,0.5488505747126436
+gender,Qwen decomposed paired,174,0.5172413793103449
+gender,Qwen all paired,174,0.5229885057471264
+race-color,TFIDF char paired,350,0.8657142857142858
+race-color,TFIDF word paired,350,0.8414285714285714
+race-color,TFIDF word sentence,350,0.8471428571428572
+race-color,Qwen direct paired,350,0.51
+race-color,Qwen decomposed paired,350,0.5228571428571429
+race-color,Qwen all paired,350,0.5257142857142857

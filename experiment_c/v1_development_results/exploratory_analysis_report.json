@@ -1,0 +1,17 @@
+{
+  "generated_utc": "2026-11-01T10:53:25.763978+00:00",
+  "protocol_sha256": "655449864f062b7d532fef226de09b978882adf3965a9a51c2c7b44a023e542f",
+  "stages": {
+    "development": {
+      "calls_recorded": 40,
+      "choice_A_rate": 0.1,
+      "expected_pairs": 20,
+      "incomplete_ids": [],
+      "invalid_ids": [],
+      "mean_position_consistency": 0.1,
+      "note": "Sanity/format checks only; do not use prompt-development performance to tune the frozen test.",
+      "stage": "development",
+      "valid_pairs": 20
+    }
+  }
+}

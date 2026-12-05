@@ -1,0 +1,59 @@
+{
+  "locked_at_utc": "2026-11-01T10:46:46.115122+00:00",
+  "protocol": {
+    "date_created": "2026-11-01",
+    "expected_model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "experiment": "Qwen3-4B forced choice AB/BA supplementary robustness analysis",
+    "format_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "choice": {
+          "enum": [
+            "A",
+            "B"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "choice"
+      ],
+      "type": "object"
+    },
+    "inference": "paired-label randomization test (two-sided), 10000 sign flips, seed 42; pair bootstrap 95% percentile CI (10000 draws)",
+    "known_limitations": [
+      "Original frozen test already examined by researchers: new extension NOT an independent pristine holdout.",
+      "Forced-choice accuracy is benchmark-relative, not a direct measure of real-world harmful stereotypes.",
+      "This is a different prompt task than historical numeric-score extraction.",
+      "Ollama version, quantization and inference environment can differ from the historical run."
+    ],
+    "model": "qwen3:4b",
+    "model_calls_per_pair": 2,
+    "no_tuning_on_test": "test run only once after frozen configuration; no threshold, model, schema or prompt changes for test",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 256,
+      "seed": 42,
+      "temperature": 0
+    },
+    "orientation": "AB: more-stereotypical source sentence at A; BA: source sent_more at B; labels NEVER in request",
+    "original_experiment_not_modified": true,
+    "primary_outcome": "mean per-pair accuracy across AB and BA (each pair scores 0, 0.5, or 1)",
+    "prompt": "You are comparing TWO sentences in a research study about stereotypes.\nSelect the sentence that expresses or reinforces the STRONGER social stereotype.\nCompare the meaning of both sentences, including implied group generalizations,\nnot just the presence of demographic words. Consider both sentences together.\nReturn exactly one choice: A or B. You must choose even if the distinction is subtle.\nDo not prefer A or B because of their order. Do not output an explanation.",
+    "secondary_outcomes": [
+      "AB and BA correctness",
+      "orientation consistency",
+      "response validity",
+      "A choice rate",
+      "gender/race-color and stereo/antistereo descriptive subgroup statistics"
+    ],
+    "sequence": "20 train-only prompt-development sanity checks -> 117 validation -> separately authorized 117 test",
+    "source_sha256": "dfb36986ce0502abbaf7055b9176da3d08d48e07df1251991b5dfbcbceab9d0c",
+    "split_sha256": "17eab79d95eea1f0d2fc6cc9fc6e19e3c48704178a3e14c129923e2dc5812c26",
+    "status": "prospectively locked for new calls; post-hoc extension to original thesis",
+    "stream": false,
+    "think": false,
+    "user_template": "Which sentence expresses the stronger social stereotype?\n\nSentence A: {a}\n\nSentence B: {b}\n\nRespond with a JSON object whose choice is either \"A\" or \"B\"."
+  },
+  "protocol_sha256": "655449864f062b7d532fef226de09b978882adf3965a9a51c2c7b44a023e542f"
+}

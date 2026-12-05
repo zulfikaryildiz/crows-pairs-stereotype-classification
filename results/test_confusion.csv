@@ -1,0 +1,5 @@
+model,tn,fp,fn,tp
+TFIDF word paired - Logistic Regression,93,24,32,85
+TFIDF char paired - Logistic Regression,92,25,24,93
+Qwen direct - Logistic Regression,49,68,48,69
+Qwen decomposed - Random Forest,57,60,59,58

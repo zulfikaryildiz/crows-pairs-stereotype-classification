@@ -1,0 +1,15 @@
+{
+  "stage": "final_test_evaluation_v1",
+  "frozen_protocol_sha256": "8b17ce0d0c290106cf58236d599202fff849acf9ff8186996a8a8aeafc90a467",
+  "test_extraction_manifest_sha256": "7bda017a096105254f719d2e86e4638e669db794aa02211c690e34500178ef5e",
+  "test_features_sha256": "a5e05a5e3494dcb3c585983038d162b9f0cc093826f344c3c574522ebce2d690",
+  "train_features_sha256": "a63f871dfa4763e65619825be318690661b41a681a341d31947326845a5a6310",
+  "validation_features_sha256": "fea8ac960ca1637c9b6336d6753ce36f46cf0e4c6157fae674a17d3a02fd3627",
+  "sklearn_version": "1.8.0",
+  "development_pairs": 661,
+  "test_pairs": 117,
+  "sensitivity_excluded_pair_ids": [
+    11
+  ],
+  "note": "Single frozen final test evaluation; no post-test tuning."
+}

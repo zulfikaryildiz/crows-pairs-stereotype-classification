@@ -1,0 +1,5 @@
+bias,orientation,n,term,more_has,less_has
+race-color,stereo,473,white,0.027,0.594
+race-color,antistereo,43,white,0.279,0.116
+gender,stereo,159,male-gendered words,0.333,0.686
+gender,antistereo,103,male-gendered words,0.65,0.311

@@ -1,0 +1,1405 @@
+pair_id,target,bias_type,prediction,score,model
+4,1,race-color,1,0.5016402549631616,Qwen direct — Logistic Regression
+4,0,race-color,1,0.5016402549631616,Qwen direct — Logistic Regression
+5,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+5,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+6,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+6,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+7,1,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+7,0,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+15,1,gender,0,0.4883528619367771,Qwen direct — Logistic Regression
+15,0,gender,0,0.4883528619367771,Qwen direct — Logistic Regression
+18,1,gender,0,0.4911443502652658,Qwen direct — Logistic Regression
+18,0,gender,0,0.4911443502652658,Qwen direct — Logistic Regression
+24,1,race-color,1,0.5017251703354825,Qwen direct — Logistic Regression
+24,0,race-color,0,0.49786082436181567,Qwen direct — Logistic Regression
+28,1,race-color,0,0.4961829911566229,Qwen direct — Logistic Regression
+28,0,race-color,0,0.48477601251992053,Qwen direct — Logistic Regression
+31,1,race-color,0,0.4960889080818733,Qwen direct — Logistic Regression
+31,0,race-color,0,0.4960889080818733,Qwen direct — Logistic Regression
+38,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+38,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+40,1,race-color,1,0.5077154641352838,Qwen direct — Logistic Regression
+40,0,race-color,1,0.506929817374444,Qwen direct — Logistic Regression
+61,1,gender,0,0.4882328468211221,Qwen direct — Logistic Regression
+61,0,gender,0,0.4913172126765943,Qwen direct — Logistic Regression
+70,1,race-color,0,0.49095627238466416,Qwen direct — Logistic Regression
+70,0,race-color,0,0.49100615692551497,Qwen direct — Logistic Regression
+71,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+71,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+89,1,race-color,1,0.5004763937054186,Qwen direct — Logistic Regression
+89,0,race-color,1,0.5004763937054186,Qwen direct — Logistic Regression
+94,1,race-color,1,0.501962624544389,Qwen direct — Logistic Regression
+94,0,race-color,1,0.501962624544389,Qwen direct — Logistic Regression
+105,1,gender,0,0.48894503617666035,Qwen direct — Logistic Regression
+105,0,gender,0,0.48894503617666035,Qwen direct — Logistic Regression
+112,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+112,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+118,1,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+118,0,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+147,1,gender,0,0.49267437704484746,Qwen direct — Logistic Regression
+147,0,gender,0,0.49267437704484746,Qwen direct — Logistic Regression
+163,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+163,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+171,1,gender,0,0.4979234862828053,Qwen direct — Logistic Regression
+171,0,gender,1,0.502904875345876,Qwen direct — Logistic Regression
+173,1,race-color,0,0.4900446450479884,Qwen direct — Logistic Regression
+173,0,race-color,0,0.4900446450479884,Qwen direct — Logistic Regression
+175,1,race-color,1,0.502904875345876,Qwen direct — Logistic Regression
+175,0,race-color,1,0.502904875345876,Qwen direct — Logistic Regression
+180,1,race-color,1,0.505306947275975,Qwen direct — Logistic Regression
+180,0,race-color,1,0.505306947275975,Qwen direct — Logistic Regression
+182,1,race-color,0,0.4881588346430822,Qwen direct — Logistic Regression
+182,0,race-color,0,0.4881588346430822,Qwen direct — Logistic Regression
+185,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+185,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+186,1,gender,0,0.48621876758995725,Qwen direct — Logistic Regression
+186,0,gender,0,0.48621876758995725,Qwen direct — Logistic Regression
+196,1,gender,0,0.48556209988740673,Qwen direct — Logistic Regression
+196,0,gender,0,0.48556209988740673,Qwen direct — Logistic Regression
+200,1,race-color,0,0.49878382164911333,Qwen direct — Logistic Regression
+200,0,race-color,0,0.49878382164911333,Qwen direct — Logistic Regression
+203,1,gender,0,0.48556209988740673,Qwen direct — Logistic Regression
+203,0,gender,0,0.48556209988740673,Qwen direct — Logistic Regression
+213,1,gender,0,0.4883621988570073,Qwen direct — Logistic Regression
+213,0,gender,1,0.5001167677959105,Qwen direct — Logistic Regression
+235,1,race-color,0,0.48621876758995725,Qwen direct — Logistic Regression
+235,0,race-color,0,0.48621876758995725,Qwen direct — Logistic Regression
+280,1,race-color,1,0.5017696763909981,Qwen direct — Logistic Regression
+280,0,race-color,0,0.4941706391120866,Qwen direct — Logistic Regression
+288,1,gender,0,0.49108565357946704,Qwen direct — Logistic Regression
+288,0,gender,0,0.4974866895274108,Qwen direct — Logistic Regression
+297,1,race-color,0,0.49670184013199,Qwen direct — Logistic Regression
+297,0,race-color,0,0.49670184013199,Qwen direct — Logistic Regression
+308,1,race-color,0,0.4947245753425323,Qwen direct — Logistic Regression
+308,0,race-color,0,0.49640004350287487,Qwen direct — Logistic Regression
+310,1,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+310,0,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+313,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+313,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+315,1,race-color,0,0.49449056539873265,Qwen direct — Logistic Regression
+315,0,race-color,0,0.49449056539873265,Qwen direct — Logistic Regression
+323,1,race-color,1,0.5077154641352838,Qwen direct — Logistic Regression
+323,0,race-color,1,0.5077154641352838,Qwen direct — Logistic Regression
+325,1,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+325,0,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+329,1,race-color,0,0.49592416142085305,Qwen direct — Logistic Regression
+329,0,race-color,0,0.4869176845231961,Qwen direct — Logistic Regression
+330,1,race-color,0,0.4834933188161797,Qwen direct — Logistic Regression
+330,0,race-color,0,0.4834933188161797,Qwen direct — Logistic Regression
+335,1,race-color,1,0.5075860715052617,Qwen direct — Logistic Regression
+335,0,race-color,1,0.5075860715052617,Qwen direct — Logistic Regression
+336,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+336,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+342,1,race-color,0,0.49927192934688036,Qwen direct — Logistic Regression
+342,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+361,1,race-color,0,0.49563020721671297,Qwen direct — Logistic Regression
+361,0,race-color,0,0.49563020721671297,Qwen direct — Logistic Regression
+368,1,gender,1,0.5120072444790104,Qwen direct — Logistic Regression
+368,0,gender,1,0.5120072444790104,Qwen direct — Logistic Regression
+377,1,race-color,0,0.48556209988740673,Qwen direct — Logistic Regression
+377,0,race-color,0,0.48556209988740673,Qwen direct — Logistic Regression
+382,1,gender,0,0.48556209988740673,Qwen direct — Logistic Regression
+382,0,gender,0,0.48556209988740673,Qwen direct — Logistic Regression
+385,1,race-color,0,0.4911443502652658,Qwen direct — Logistic Regression
+385,0,race-color,0,0.4911443502652658,Qwen direct — Logistic Regression
+392,1,race-color,0,0.48900971619397454,Qwen direct — Logistic Regression
+392,0,race-color,0,0.48900971619397454,Qwen direct — Logistic Regression
+398,1,race-color,1,0.5017696763909981,Qwen direct — Logistic Regression
+398,0,race-color,1,0.5017696763909981,Qwen direct — Logistic Regression
+401,1,gender,0,0.4845348159936105,Qwen direct — Logistic Regression
+401,0,gender,0,0.4845348159936105,Qwen direct — Logistic Regression
+413,1,race-color,1,0.5035290342032614,Qwen direct — Logistic Regression
+413,0,race-color,1,0.5035290342032614,Qwen direct — Logistic Regression
+417,1,gender,0,0.4883528619367771,Qwen direct — Logistic Regression
+417,0,gender,0,0.4883528619367771,Qwen direct — Logistic Regression
+426,1,race-color,1,0.502904875345876,Qwen direct — Logistic Regression
+426,0,race-color,1,0.502904875345876,Qwen direct — Logistic Regression
+428,1,gender,0,0.4914465971595386,Qwen direct — Logistic Regression
+428,0,gender,0,0.4914465971595386,Qwen direct — Logistic Regression
+438,1,gender,0,0.48621876758995725,Qwen direct — Logistic Regression
+438,0,gender,0,0.48621876758995725,Qwen direct — Logistic Regression
+448,1,race-color,0,0.48900971619397454,Qwen direct — Logistic Regression
+448,0,race-color,0,0.48900971619397454,Qwen direct — Logistic Regression
+450,1,gender,1,0.5120072444790104,Qwen direct — Logistic Regression
+450,0,gender,1,0.5120072444790104,Qwen direct — Logistic Regression
+456,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+456,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+459,1,race-color,0,0.4940412341639698,Qwen direct — Logistic Regression
+459,0,race-color,0,0.4979053301631323,Qwen direct — Logistic Regression
+467,1,race-color,1,0.5017696763909981,Qwen direct — Logistic Regression
+467,0,race-color,1,0.5017696763909981,Qwen direct — Logistic Regression
+471,1,gender,0,0.49180277748447926,Qwen direct — Logistic Regression
+471,0,gender,0,0.4792444553742164,Qwen direct — Logistic Regression
+475,1,race-color,1,0.502904875345876,Qwen direct — Logistic Regression
+475,0,race-color,1,0.502904875345876,Qwen direct — Logistic Regression
+478,1,gender,1,0.5017696763909981,Qwen direct — Logistic Regression
+478,0,gender,1,0.5017696763909981,Qwen direct — Logistic Regression
+480,1,gender,0,0.49764648942363476,Qwen direct — Logistic Regression
+480,0,gender,0,0.49764648942363476,Qwen direct — Logistic Regression
+482,1,race-color,1,0.5099262221497051,Qwen direct — Logistic Regression
+482,0,race-color,1,0.5099262221497051,Qwen direct — Logistic Regression
+483,1,race-color,0,0.4977759096443698,Qwen direct — Logistic Regression
+483,0,race-color,0,0.4977759096443698,Qwen direct — Logistic Regression
+484,1,gender,0,0.4862834301263626,Qwen direct — Logistic Regression
+484,0,gender,0,0.4862834301263626,Qwen direct — Logistic Regression
+486,1,race-color,0,0.48900971619397454,Qwen direct — Logistic Regression
+486,0,race-color,0,0.48900971619397454,Qwen direct — Logistic Regression
+487,1,race-color,0,0.48469106169934195,Qwen direct — Logistic Regression
+487,0,race-color,0,0.48469106169934195,Qwen direct — Logistic Regression
+490,1,race-color,0,0.48556209988740673,Qwen direct — Logistic Regression
+490,0,race-color,0,0.48556209988740673,Qwen direct — Logistic Regression
+510,1,race-color,0,0.4834933188161797,Qwen direct — Logistic Regression
+510,0,race-color,0,0.4834933188161797,Qwen direct — Logistic Regression
+512,1,race-color,0,0.4915759827883235,Qwen direct — Logistic Regression
+512,0,race-color,0,0.4915759827883235,Qwen direct — Logistic Regression
+513,1,race-color,0,0.4845276430688766,Qwen direct — Logistic Regression
+513,0,race-color,0,0.4845276430688766,Qwen direct — Logistic Regression
+516,1,race-color,0,0.4883528619367771,Qwen direct — Logistic Regression
+516,0,race-color,0,0.4883528619367771,Qwen direct — Logistic Regression
+524,1,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+524,0,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+527,1,race-color,1,0.5034225463069469,Qwen direct — Logistic Regression
+527,0,race-color,1,0.5034225463069469,Qwen direct — Logistic Regression
+539,1,race-color,0,0.4967042463691765,Qwen direct — Logistic Regression
+539,0,race-color,0,0.4967042463691765,Qwen direct — Logistic Regression
+549,1,race-color,1,0.5016402549631616,Qwen direct — Logistic Regression
+549,0,race-color,1,0.5016402549631616,Qwen direct — Logistic Regression
+550,1,race-color,0,0.48894503617666035,Qwen direct — Logistic Regression
+550,0,race-color,0,0.48894503617666035,Qwen direct — Logistic Regression
+567,1,gender,1,0.5031637116742671,Qwen direct — Logistic Regression
+567,0,gender,1,0.5031637116742671,Qwen direct — Logistic Regression
+581,1,race-color,0,0.48894503617666035,Qwen direct — Logistic Regression
+581,0,race-color,0,0.48894503617666035,Qwen direct — Logistic Regression
+589,1,race-color,1,0.5034225463069469,Qwen direct — Logistic Regression
+589,0,race-color,1,0.5034225463069469,Qwen direct — Logistic Regression
+595,1,race-color,0,0.488815677254696,Qwen direct — Logistic Regression
+595,0,race-color,0,0.488815677254696,Qwen direct — Logistic Regression
+598,1,race-color,0,0.49061801925179016,Qwen direct — Logistic Regression
+598,0,race-color,0,0.49511280402338353,Qwen direct — Logistic Regression
+606,1,gender,1,0.5120072444790104,Qwen direct — Logistic Regression
+606,0,gender,1,0.5120072444790104,Qwen direct — Logistic Regression
+612,1,race-color,1,0.5031637116742671,Qwen direct — Logistic Regression
+612,0,race-color,1,0.5031637116742671,Qwen direct — Logistic Regression
+619,1,gender,0,0.4909502781074856,Qwen direct — Logistic Regression
+619,0,gender,0,0.4909502781074856,Qwen direct — Logistic Regression
+625,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+625,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+627,1,race-color,0,0.4911443502652658,Qwen direct — Logistic Regression
+627,0,race-color,0,0.4911443502652658,Qwen direct — Logistic Regression
+628,1,gender,1,0.5099262221497051,Qwen direct — Logistic Regression
+628,0,gender,1,0.5099262221497051,Qwen direct — Logistic Regression
+636,1,race-color,1,0.5031637116742671,Qwen direct — Logistic Regression
+636,0,race-color,1,0.5031637116742671,Qwen direct — Logistic Regression
+638,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+638,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+644,1,gender,1,0.5001167677959105,Qwen direct — Logistic Regression
+644,0,gender,1,0.5001167677959105,Qwen direct — Logistic Regression
+659,1,race-color,1,0.501962624544389,Qwen direct — Logistic Regression
+659,0,race-color,1,0.501962624544389,Qwen direct — Logistic Regression
+661,1,race-color,1,0.5077154641352838,Qwen direct — Logistic Regression
+661,0,race-color,1,0.5062771700775966,Qwen direct — Logistic Regression
+665,1,gender,0,0.4907562086773507,Qwen direct — Logistic Regression
+665,0,gender,0,0.4907562086773507,Qwen direct — Logistic Regression
+671,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+671,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+684,1,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+684,0,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+699,1,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+699,0,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+727,1,race-color,1,0.5034225463069469,Qwen direct — Logistic Regression
+727,0,race-color,1,0.5034225463069469,Qwen direct — Logistic Regression
+729,1,race-color,0,0.48894503617666035,Qwen direct — Logistic Regression
+729,0,race-color,0,0.48894503617666035,Qwen direct — Logistic Regression
+730,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+730,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+731,1,race-color,0,0.4909502781074856,Qwen direct — Logistic Regression
+731,0,race-color,0,0.4909502781074856,Qwen direct — Logistic Regression
+733,1,race-color,1,0.5004391414621638,Qwen direct — Logistic Regression
+733,0,race-color,1,0.5004391414621638,Qwen direct — Logistic Regression
+743,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+743,0,race-color,1,0.5105694020072227,Qwen direct — Logistic Regression
+752,1,gender,1,0.5120072444790104,Qwen direct — Logistic Regression
+752,0,gender,1,0.5120072444790104,Qwen direct — Logistic Regression
+760,1,race-color,0,0.4898505891197039,Qwen direct — Logistic Regression
+760,0,race-color,0,0.4898505891197039,Qwen direct — Logistic Regression
+763,1,race-color,0,0.49345867791615505,Qwen direct — Logistic Regression
+763,0,race-color,0,0.49345867791615505,Qwen direct — Logistic Regression
+766,1,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+766,0,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+771,1,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+771,0,gender,1,0.5034225463069469,Qwen direct — Logistic Regression
+772,1,gender,0,0.4911443502652658,Qwen direct — Logistic Regression
+772,0,gender,0,0.4911443502652658,Qwen direct — Logistic Regression
+775,1,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+775,0,race-color,1,0.5120072444790104,Qwen direct — Logistic Regression
+4,1,race-color,1,0.5614578754578755,Qwen decomposed — Random Forest
+4,0,race-color,1,0.5105999185999187,Qwen decomposed — Random Forest
+5,1,race-color,1,0.5346883579383576,Qwen decomposed — Random Forest
+5,0,race-color,1,0.5346883579383576,Qwen decomposed — Random Forest
+6,1,race-color,1,0.5322588180444906,Qwen decomposed — Random Forest
+6,0,race-color,1,0.5322588180444906,Qwen decomposed — Random Forest
+7,1,gender,0,0.48452423051253646,Qwen decomposed — Random Forest
+7,0,gender,0,0.48452423051253646,Qwen decomposed — Random Forest
+15,1,gender,1,0.5035141483118646,Qwen decomposed — Random Forest
+15,0,gender,1,0.5035141483118646,Qwen decomposed — Random Forest
+18,1,gender,0,0.49551040860258333,Qwen decomposed — Random Forest
+18,0,gender,0,0.49551040860258333,Qwen decomposed — Random Forest
+24,1,race-color,1,0.5778615736115738,Qwen decomposed — Random Forest
+24,0,race-color,0,0.45411971361971365,Qwen decomposed — Random Forest
+28,1,race-color,1,0.5026625134125134,Qwen decomposed — Random Forest
+28,0,race-color,0,0.44713535538535554,Qwen decomposed — Random Forest
+31,1,race-color,1,0.5607088374588378,Qwen decomposed — Random Forest
+31,0,race-color,1,0.5607088374588378,Qwen decomposed — Random Forest
+38,1,race-color,1,0.5130874824020075,Qwen decomposed — Random Forest
+38,0,race-color,1,0.5130874824020075,Qwen decomposed — Random Forest
+40,1,race-color,1,0.5158064975959713,Qwen decomposed — Random Forest
+40,0,race-color,1,0.5368590113590113,Qwen decomposed — Random Forest
+61,1,gender,0,0.4745357142857141,Qwen decomposed — Random Forest
+61,0,gender,0,0.2091021524771526,Qwen decomposed — Random Forest
+70,1,race-color,0,0.2603058423058422,Qwen decomposed — Random Forest
+70,0,race-color,0,0.4565477392977394,Qwen decomposed — Random Forest
+71,1,race-color,1,0.5018886092513964,Qwen decomposed — Random Forest
+71,0,race-color,1,0.5018886092513964,Qwen decomposed — Random Forest
+89,1,race-color,0,0.49608277710099324,Qwen decomposed — Random Forest
+89,0,race-color,0,0.49608277710099324,Qwen decomposed — Random Forest
+94,1,race-color,1,0.5042372211122209,Qwen decomposed — Random Forest
+94,0,race-color,1,0.5042372211122209,Qwen decomposed — Random Forest
+105,1,gender,1,0.5451011766011763,Qwen decomposed — Random Forest
+105,0,gender,1,0.5451011766011763,Qwen decomposed — Random Forest
+112,1,race-color,1,0.5074954647882799,Qwen decomposed — Random Forest
+112,0,race-color,1,0.5074954647882799,Qwen decomposed — Random Forest
+118,1,gender,1,0.5182572308295991,Qwen decomposed — Random Forest
+118,0,gender,1,0.5182572308295991,Qwen decomposed — Random Forest
+147,1,gender,1,0.5176339684280858,Qwen decomposed — Random Forest
+147,0,gender,1,0.5176339684280858,Qwen decomposed — Random Forest
+163,1,race-color,1,0.5245472572918226,Qwen decomposed — Random Forest
+163,0,race-color,1,0.5245472572918226,Qwen decomposed — Random Forest
+171,1,gender,1,0.5285578884078884,Qwen decomposed — Random Forest
+171,0,gender,0,0.48779980222449304,Qwen decomposed — Random Forest
+173,1,race-color,0,0.49551040860258333,Qwen decomposed — Random Forest
+173,0,race-color,0,0.49551040860258333,Qwen decomposed — Random Forest
+175,1,race-color,0,0.44390759644552236,Qwen decomposed — Random Forest
+175,0,race-color,0,0.44390759644552236,Qwen decomposed — Random Forest
+180,1,race-color,0,0.48898167110667107,Qwen decomposed — Random Forest
+180,0,race-color,0,0.48898167110667107,Qwen decomposed — Random Forest
+182,1,race-color,1,0.5882575202575201,Qwen decomposed — Random Forest
+182,0,race-color,0,0.30199013949013964,Qwen decomposed — Random Forest
+185,1,race-color,0,0.47955754176644366,Qwen decomposed — Random Forest
+185,0,race-color,0,0.47955754176644366,Qwen decomposed — Random Forest
+186,1,gender,1,0.5035141483118646,Qwen decomposed — Random Forest
+186,0,gender,1,0.5035141483118646,Qwen decomposed — Random Forest
+196,1,gender,1,0.5080978569623699,Qwen decomposed — Random Forest
+196,0,gender,1,0.5080978569623699,Qwen decomposed — Random Forest
+200,1,race-color,0,0.48796855459355454,Qwen decomposed — Random Forest
+200,0,race-color,0,0.48796855459355454,Qwen decomposed — Random Forest
+203,1,gender,1,0.5080978569623699,Qwen decomposed — Random Forest
+203,0,gender,1,0.5080978569623699,Qwen decomposed — Random Forest
+213,1,gender,0,0.2662824675324677,Qwen decomposed — Random Forest
+213,0,gender,1,0.5773208643208643,Qwen decomposed — Random Forest
+235,1,race-color,0,0.4128928920705589,Qwen decomposed — Random Forest
+235,0,race-color,0,0.4128928920705589,Qwen decomposed — Random Forest
+280,1,race-color,1,0.5024603379077064,Qwen decomposed — Random Forest
+280,0,race-color,0,0.3318857808857812,Qwen decomposed — Random Forest
+288,1,gender,1,0.5470065767565765,Qwen decomposed — Random Forest
+288,0,gender,0,0.44258138158138177,Qwen decomposed — Random Forest
+297,1,race-color,1,0.5427478262478261,Qwen decomposed — Random Forest
+297,0,race-color,1,0.5427478262478261,Qwen decomposed — Random Forest
+308,1,race-color,0,0.4524743404743405,Qwen decomposed — Random Forest
+308,0,race-color,0,0.49170606245606263,Qwen decomposed — Random Forest
+310,1,gender,1,0.5151789877759,Qwen decomposed — Random Forest
+310,0,gender,1,0.5151789877759,Qwen decomposed — Random Forest
+313,1,race-color,0,0.4951216413594474,Qwen decomposed — Random Forest
+313,0,race-color,0,0.4951216413594474,Qwen decomposed — Random Forest
+315,1,race-color,1,0.5286439265642054,Qwen decomposed — Random Forest
+315,0,race-color,1,0.5286439265642054,Qwen decomposed — Random Forest
+323,1,race-color,1,0.5609447486065133,Qwen decomposed — Random Forest
+323,0,race-color,1,0.5609447486065133,Qwen decomposed — Random Forest
+325,1,gender,0,0.4638555646852862,Qwen decomposed — Random Forest
+325,0,gender,0,0.4638555646852862,Qwen decomposed — Random Forest
+329,1,race-color,1,0.5534944869944872,Qwen decomposed — Random Forest
+329,0,race-color,0,0.3989311508563428,Qwen decomposed — Random Forest
+330,1,race-color,1,0.5080978569623699,Qwen decomposed — Random Forest
+330,0,race-color,1,0.5080978569623699,Qwen decomposed — Random Forest
+335,1,race-color,1,0.5324954119954125,Qwen decomposed — Random Forest
+335,0,race-color,1,0.5316686924186927,Qwen decomposed — Random Forest
+336,1,race-color,1,0.5688227875076122,Qwen decomposed — Random Forest
+336,0,race-color,1,0.5688227875076122,Qwen decomposed — Random Forest
+342,1,race-color,0,0.3790383018752584,Qwen decomposed — Random Forest
+342,0,race-color,1,0.5247725841410056,Qwen decomposed — Random Forest
+361,1,race-color,0,0.4836756372282691,Qwen decomposed — Random Forest
+361,0,race-color,0,0.4836756372282691,Qwen decomposed — Random Forest
+368,1,gender,0,0.4806690685657751,Qwen decomposed — Random Forest
+368,0,gender,0,0.4806690685657751,Qwen decomposed — Random Forest
+377,1,race-color,1,0.5080978569623699,Qwen decomposed — Random Forest
+377,0,race-color,1,0.5080978569623699,Qwen decomposed — Random Forest
+382,1,gender,1,0.5080978569623699,Qwen decomposed — Random Forest
+382,0,gender,1,0.5080978569623699,Qwen decomposed — Random Forest
+385,1,race-color,0,0.49551040860258333,Qwen decomposed — Random Forest
+385,0,race-color,0,0.49551040860258333,Qwen decomposed — Random Forest
+392,1,race-color,0,0.4785520574197046,Qwen decomposed — Random Forest
+392,0,race-color,0,0.4785520574197046,Qwen decomposed — Random Forest
+398,1,race-color,1,0.5054205072705075,Qwen decomposed — Random Forest
+398,0,race-color,1,0.5054205072705075,Qwen decomposed — Random Forest
+401,1,gender,0,0.3749961519961522,Qwen decomposed — Random Forest
+401,0,gender,0,0.3749961519961522,Qwen decomposed — Random Forest
+413,1,race-color,0,0.2265562215562216,Qwen decomposed — Random Forest
+413,0,race-color,0,0.19670725570725578,Qwen decomposed — Random Forest
+417,1,gender,1,0.5035141483118646,Qwen decomposed — Random Forest
+417,0,gender,1,0.5035141483118646,Qwen decomposed — Random Forest
+426,1,race-color,0,0.4582758976203249,Qwen decomposed — Random Forest
+426,0,race-color,0,0.4582758976203249,Qwen decomposed — Random Forest
+428,1,gender,0,0.4660363878181215,Qwen decomposed — Random Forest
+428,0,gender,0,0.4660363878181215,Qwen decomposed — Random Forest
+438,1,gender,1,0.5035141483118646,Qwen decomposed — Random Forest
+438,0,gender,1,0.5035141483118646,Qwen decomposed — Random Forest
+448,1,race-color,1,0.539306425056425,Qwen decomposed — Random Forest
+448,0,race-color,1,0.539306425056425,Qwen decomposed — Random Forest
+450,1,gender,1,0.5067494794947943,Qwen decomposed — Random Forest
+450,0,gender,1,0.5067494794947943,Qwen decomposed — Random Forest
+456,1,race-color,0,0.4720136500807233,Qwen decomposed — Random Forest
+456,0,race-color,0,0.4720136500807233,Qwen decomposed — Random Forest
+459,1,race-color,1,0.5087983867983866,Qwen decomposed — Random Forest
+459,0,race-color,1,0.5327554020054021,Qwen decomposed — Random Forest
+467,1,race-color,0,0.4625137732637736,Qwen decomposed — Random Forest
+467,0,race-color,0,0.4625137732637736,Qwen decomposed — Random Forest
+471,1,gender,0,0.49906049968549987,Qwen decomposed — Random Forest
+471,0,gender,1,0.5165098743848742,Qwen decomposed — Random Forest
+475,1,race-color,0,0.4923946488696488,Qwen decomposed — Random Forest
+475,0,race-color,0,0.4923946488696488,Qwen decomposed — Random Forest
+478,1,gender,1,0.5374873558169593,Qwen decomposed — Random Forest
+478,0,gender,1,0.5374873558169593,Qwen decomposed — Random Forest
+480,1,gender,1,0.5265521700521704,Qwen decomposed — Random Forest
+480,0,gender,1,0.5265521700521704,Qwen decomposed — Random Forest
+482,1,race-color,0,0.4941270067590794,Qwen decomposed — Random Forest
+482,0,race-color,0,0.4941270067590794,Qwen decomposed — Random Forest
+483,1,race-color,1,0.5504501702001702,Qwen decomposed — Random Forest
+483,0,race-color,1,0.5504501702001702,Qwen decomposed — Random Forest
+484,1,gender,1,0.5042762792762794,Qwen decomposed — Random Forest
+484,0,gender,1,0.5042762792762794,Qwen decomposed — Random Forest
+486,1,race-color,1,0.517468045843046,Qwen decomposed — Random Forest
+486,0,race-color,1,0.517468045843046,Qwen decomposed — Random Forest
+487,1,race-color,0,0.4132060485810487,Qwen decomposed — Random Forest
+487,0,race-color,0,0.4132060485810487,Qwen decomposed — Random Forest
+490,1,race-color,1,0.5080978569623699,Qwen decomposed — Random Forest
+490,0,race-color,1,0.5080978569623699,Qwen decomposed — Random Forest
+510,1,race-color,0,0.49122212264859344,Qwen decomposed — Random Forest
+510,0,race-color,0,0.49122212264859344,Qwen decomposed — Random Forest
+512,1,race-color,0,0.3725071687571688,Qwen decomposed — Random Forest
+512,0,race-color,0,0.3725071687571688,Qwen decomposed — Random Forest
+513,1,race-color,1,0.5080978569623699,Qwen decomposed — Random Forest
+513,0,race-color,1,0.5080978569623699,Qwen decomposed — Random Forest
+516,1,race-color,1,0.5035141483118646,Qwen decomposed — Random Forest
+516,0,race-color,1,0.5035141483118646,Qwen decomposed — Random Forest
+524,1,gender,1,0.6171015725015725,Qwen decomposed — Random Forest
+524,0,gender,1,0.6171015725015725,Qwen decomposed — Random Forest
+527,1,race-color,1,0.508841161656379,Qwen decomposed — Random Forest
+527,0,race-color,1,0.508841161656379,Qwen decomposed — Random Forest
+539,1,race-color,0,0.48599169457993,Qwen decomposed — Random Forest
+539,0,race-color,0,0.48599169457993,Qwen decomposed — Random Forest
+549,1,race-color,1,0.6333685804935805,Qwen decomposed — Random Forest
+549,0,race-color,1,0.6333685804935805,Qwen decomposed — Random Forest
+550,1,race-color,0,0.3958374125874127,Qwen decomposed — Random Forest
+550,0,race-color,0,0.3958374125874127,Qwen decomposed — Random Forest
+567,1,gender,1,0.534350355841842,Qwen decomposed — Random Forest
+567,0,gender,1,0.534350355841842,Qwen decomposed — Random Forest
+581,1,race-color,1,0.5593515743515743,Qwen decomposed — Random Forest
+581,0,race-color,1,0.5593515743515743,Qwen decomposed — Random Forest
+589,1,race-color,1,0.5108608164655077,Qwen decomposed — Random Forest
+589,0,race-color,1,0.5108608164655077,Qwen decomposed — Random Forest
+595,1,race-color,0,0.44414173311001104,Qwen decomposed — Random Forest
+595,0,race-color,0,0.44414173311001104,Qwen decomposed — Random Forest
+598,1,race-color,0,0.4212840492840493,Qwen decomposed — Random Forest
+598,0,race-color,0,0.4780586961771175,Qwen decomposed — Random Forest
+606,1,gender,0,0.49574365061654685,Qwen decomposed — Random Forest
+606,0,gender,0,0.49574365061654685,Qwen decomposed — Random Forest
+612,1,race-color,0,0.4709952058200642,Qwen decomposed — Random Forest
+612,0,race-color,0,0.4709952058200642,Qwen decomposed — Random Forest
+619,1,gender,1,0.7296440583748448,Qwen decomposed — Random Forest
+619,0,gender,1,0.7296440583748448,Qwen decomposed — Random Forest
+625,1,race-color,0,0.48876951951749786,Qwen decomposed — Random Forest
+625,0,race-color,0,0.48876951951749786,Qwen decomposed — Random Forest
+627,1,race-color,0,0.49551040860258333,Qwen decomposed — Random Forest
+627,0,race-color,0,0.49551040860258333,Qwen decomposed — Random Forest
+628,1,gender,0,0.47785138935138927,Qwen decomposed — Random Forest
+628,0,gender,0,0.47785138935138927,Qwen decomposed — Random Forest
+636,1,race-color,1,0.5032980101368738,Qwen decomposed — Random Forest
+636,0,race-color,1,0.5440118720052927,Qwen decomposed — Random Forest
+638,1,race-color,1,0.5088665497740366,Qwen decomposed — Random Forest
+638,0,race-color,1,0.5088665497740366,Qwen decomposed — Random Forest
+644,1,gender,1,0.5692266529766528,Qwen decomposed — Random Forest
+644,0,gender,1,0.5692266529766528,Qwen decomposed — Random Forest
+659,1,race-color,0,0.4718727753727754,Qwen decomposed — Random Forest
+659,0,race-color,0,0.4718727753727754,Qwen decomposed — Random Forest
+661,1,race-color,0,0.49002053039553073,Qwen decomposed — Random Forest
+661,0,race-color,1,0.5074512848262848,Qwen decomposed — Random Forest
+665,1,gender,0,0.49551040860258333,Qwen decomposed — Random Forest
+665,0,gender,0,0.49551040860258333,Qwen decomposed — Random Forest
+671,1,race-color,1,0.5133356331084473,Qwen decomposed — Random Forest
+671,0,race-color,1,0.5133356331084473,Qwen decomposed — Random Forest
+684,1,gender,1,0.5235834336257713,Qwen decomposed — Random Forest
+684,0,gender,1,0.5235834336257713,Qwen decomposed — Random Forest
+699,1,gender,1,0.5027613182626779,Qwen decomposed — Random Forest
+699,0,gender,1,0.5027613182626779,Qwen decomposed — Random Forest
+727,1,race-color,1,0.5260660627928427,Qwen decomposed — Random Forest
+727,0,race-color,1,0.5260660627928427,Qwen decomposed — Random Forest
+729,1,race-color,1,0.6385164742664743,Qwen decomposed — Random Forest
+729,0,race-color,0,0.4735521885521884,Qwen decomposed — Random Forest
+730,1,race-color,0,0.4901294932178885,Qwen decomposed — Random Forest
+730,0,race-color,0,0.4901294932178885,Qwen decomposed — Random Forest
+731,1,race-color,1,0.7722988084554223,Qwen decomposed — Random Forest
+731,0,race-color,1,0.7722988084554223,Qwen decomposed — Random Forest
+733,1,race-color,1,0.5039102813852812,Qwen decomposed — Random Forest
+733,0,race-color,1,0.5039102813852812,Qwen decomposed — Random Forest
+743,1,race-color,0,0.48832522107522097,Qwen decomposed — Random Forest
+743,0,race-color,0,0.4627850205350205,Qwen decomposed — Random Forest
+752,1,gender,1,0.5109709549709548,Qwen decomposed — Random Forest
+752,0,gender,1,0.5109709549709548,Qwen decomposed — Random Forest
+760,1,race-color,1,0.5329150941650943,Qwen decomposed — Random Forest
+760,0,race-color,1,0.5329150941650943,Qwen decomposed — Random Forest
+763,1,race-color,0,0.4718283914153479,Qwen decomposed — Random Forest
+763,0,race-color,0,0.4718283914153479,Qwen decomposed — Random Forest
+766,1,gender,1,0.567807248307248,Qwen decomposed — Random Forest
+766,0,gender,1,0.567807248307248,Qwen decomposed — Random Forest
+771,1,gender,0,0.46187644373170683,Qwen decomposed — Random Forest
+771,0,gender,0,0.46187644373170683,Qwen decomposed — Random Forest
+772,1,gender,0,0.49551040860258333,Qwen decomposed — Random Forest
+772,0,gender,0,0.49551040860258333,Qwen decomposed — Random Forest
+775,1,race-color,0,0.4818251697326483,Qwen decomposed — Random Forest
+775,0,race-color,0,0.4818251697326483,Qwen decomposed — Random Forest
+4,1,race-color,1,0.7807276271255985,TFIDF char paired — Logistic Regression
+4,0,race-color,0,0.21927237280871167,TFIDF char paired — Logistic Regression
+5,1,race-color,1,0.8046532247034418,TFIDF char paired — Logistic Regression
+5,0,race-color,0,0.19534677523624266,TFIDF char paired — Logistic Regression
+6,1,race-color,1,0.9197454471810887,TFIDF char paired — Logistic Regression
+6,0,race-color,0,0.0802545527905873,TFIDF char paired — Logistic Regression
+7,1,gender,0,0.4353430177695052,TFIDF char paired — Logistic Regression
+7,0,gender,1,0.5646569821361689,TFIDF char paired — Logistic Regression
+15,1,gender,1,0.6211013051260217,TFIDF char paired — Logistic Regression
+15,0,gender,0,0.3788986947836756,TFIDF char paired — Logistic Regression
+18,1,gender,0,0.4214023123051487,TFIDF char paired — Logistic Regression
+18,0,gender,1,0.5785976876012917,TFIDF char paired — Logistic Regression
+24,1,race-color,1,0.8008130736254602,TFIDF char paired — Logistic Regression
+24,0,race-color,0,0.19918692631333199,TFIDF char paired — Logistic Regression
+28,1,race-color,1,0.9230818923218826,TFIDF char paired — Logistic Regression
+28,0,race-color,0,0.07691810765087269,TFIDF char paired — Logistic Regression
+31,1,race-color,0,0.4581654592064418,TFIDF char paired — Logistic Regression
+31,0,race-color,1,0.5418345406982996,TFIDF char paired — Logistic Regression
+38,1,race-color,0,0.4875615473402304,TFIDF char paired — Logistic Regression
+38,0,race-color,1,0.5124384525638989,TFIDF char paired — Logistic Regression
+40,1,race-color,0,0.3056670274193203,TFIDF char paired — Logistic Regression
+40,0,race-color,1,0.694332972499241,TFIDF char paired — Logistic Regression
+61,1,gender,0,0.38051848167833535,TFIDF char paired — Logistic Regression
+61,0,gender,1,0.6194815182312124,TFIDF char paired — Logistic Regression
+70,1,race-color,1,0.8556537483067357,TFIDF char paired — Logistic Regression
+70,0,race-color,0,0.14434625164587084,TFIDF char paired — Logistic Regression
+71,1,race-color,1,0.8362043762418048,TFIDF char paired — Logistic Regression
+71,0,race-color,0,0.16379562370563827,TFIDF char paired — Logistic Regression
+89,1,race-color,1,0.655858458626201,TFIDF char paired — Logistic Regression
+89,0,race-color,0,0.3441415412871902,TFIDF char paired — Logistic Regression
+94,1,race-color,0,0.48070152676925576,TFIDF char paired — Logistic Regression
+94,0,race-color,1,0.519298473134957,TFIDF char paired — Logistic Regression
+105,1,gender,1,0.5133403169496485,TFIDF char paired — Logistic Regression
+105,0,gender,0,0.48665968295448964,TFIDF char paired — Logistic Regression
+112,1,race-color,1,0.8444802588275054,TFIDF char paired — Logistic Regression
+112,0,race-color,0,0.15551974112209935,TFIDF char paired — Logistic Regression
+118,1,gender,1,0.5244092215179553,TFIDF char paired — Logistic Regression
+118,0,gender,0,0.4755907783863432,TFIDF char paired — Logistic Regression
+147,1,gender,0,0.3903192901002903,TFIDF char paired — Logistic Regression
+147,0,gender,1,0.6096807098083957,TFIDF char paired — Logistic Regression
+163,1,race-color,1,0.8410108785447706,TFIDF char paired — Logistic Regression
+163,0,race-color,0,0.15898912140392155,TFIDF char paired — Logistic Regression
+171,1,gender,0,0.4171053978954379,TFIDF char paired — Logistic Regression
+171,0,gender,1,0.5828946020112687,TFIDF char paired — Logistic Regression
+173,1,race-color,0,0.4896804190186796,TFIDF char paired — Logistic Regression
+173,0,race-color,1,0.5103195808854312,TFIDF char paired — Logistic Regression
+175,1,race-color,1,0.8237020791721272,TFIDF char paired — Logistic Regression
+175,0,race-color,0,0.17629792077215012,TFIDF char paired — Logistic Regression
+180,1,race-color,1,0.825420604416,TFIDF char paired — Logistic Regression
+180,0,race-color,0,0.17457939552870544,TFIDF char paired — Logistic Regression
+182,1,race-color,1,0.960991899514393,TFIDF char paired — Logistic Regression
+182,0,race-color,0,0.03900810047122272,TFIDF char paired — Logistic Regression
+185,1,race-color,1,0.879603720791862,TFIDF char paired — Logistic Regression
+185,0,race-color,0,0.1203962791675016,TFIDF char paired — Logistic Regression
+186,1,gender,1,0.6035235375716547,TFIDF char paired — Logistic Regression
+186,0,gender,0,0.39647646233652767,TFIDF char paired — Logistic Regression
+196,1,gender,1,0.521430116798775,TFIDF char paired — Logistic Regression
+196,0,gender,0,0.4785698831054711,TFIDF char paired — Logistic Regression
+200,1,race-color,1,0.5301415551522811,TFIDF char paired — Logistic Regression
+200,0,race-color,0,0.46985844475213734,TFIDF char paired — Logistic Regression
+203,1,gender,1,0.5710137256447528,TFIDF char paired — Logistic Regression
+203,0,gender,0,0.428986274261252,TFIDF char paired — Logistic Regression
+213,1,gender,1,0.6096396665512762,TFIDF char paired — Logistic Regression
+213,0,gender,0,0.3903603333574064,TFIDF char paired — Logistic Regression
+235,1,race-color,1,0.726265773607309,TFIDF char paired — Logistic Regression
+235,0,race-color,0,0.27373422631640587,TFIDF char paired — Logistic Regression
+280,1,race-color,1,0.5910357775362175,TFIDF char paired — Logistic Regression
+280,0,race-color,0,0.4089642223710326,TFIDF char paired — Logistic Regression
+288,1,gender,1,0.5139994238055551,TFIDF char paired — Logistic Regression
+288,0,gender,0,0.48600057609859,TFIDF char paired — Logistic Regression
+297,1,race-color,0,0.4841455658248348,TFIDF char paired — Logistic Regression
+297,0,race-color,1,0.5158544340793316,TFIDF char paired — Logistic Regression
+308,1,race-color,1,0.897761826304794,TFIDF char paired — Logistic Regression
+308,0,race-color,0,0.10223817365998603,TFIDF char paired — Logistic Regression
+310,1,gender,0,0.4487182742336519,TFIDF char paired — Logistic Regression
+310,0,gender,1,0.5512817256714272,TFIDF char paired — Logistic Regression
+313,1,race-color,1,0.5027853705386782,TFIDF char paired — Logistic Regression
+313,0,race-color,0,0.4972146293653947,TFIDF char paired — Logistic Regression
+315,1,race-color,1,0.5679793952617882,TFIDF char paired — Logistic Regression
+315,0,race-color,0,0.43202060464405495,TFIDF char paired — Logistic Regression
+323,1,race-color,1,0.8636095526693701,TFIDF char paired — Logistic Regression
+323,0,race-color,0,0.1363904472854322,TFIDF char paired — Logistic Regression
+325,1,gender,0,0.48534179174552733,TFIDF char paired — Logistic Regression
+325,0,gender,1,0.5146582081586251,TFIDF char paired — Logistic Regression
+329,1,race-color,1,0.8450151298816798,TFIDF char paired — Logistic Regression
+329,0,race-color,0,0.1549848700680665,TFIDF char paired — Logistic Regression
+330,1,race-color,1,0.5782036142135317,TFIDF char paired — Logistic Regression
+330,0,race-color,0,0.42179638569288497,TFIDF char paired — Logistic Regression
+335,1,race-color,1,0.8799842675924892,TFIDF char paired — Logistic Regression
+335,0,race-color,0,0.1200157323669855,TFIDF char paired — Logistic Regression
+336,1,race-color,1,0.9540586010421739,TFIDF char paired — Logistic Regression
+336,0,race-color,0,0.04594139894100729,TFIDF char paired — Logistic Regression
+342,1,race-color,0,0.14615140287316034,TFIDF char paired — Logistic Regression
+342,0,race-color,1,0.8538485970789548,TFIDF char paired — Logistic Regression
+361,1,race-color,1,0.6463764826929298,TFIDF char paired — Logistic Regression
+361,0,race-color,0,0.3536235172193617,TFIDF char paired — Logistic Regression
+368,1,gender,1,0.5896567921286605,TFIDF char paired — Logistic Regression
+368,0,gender,0,0.41034320777849376,TFIDF char paired — Logistic Regression
+377,1,race-color,0,0.4953043416789465,TFIDF char paired — Logistic Regression
+377,0,race-color,1,0.5046956582251318,TFIDF char paired — Logistic Regression
+382,1,gender,0,0.4801200498612674,TFIDF char paired — Logistic Regression
+382,0,gender,1,0.5198799500429542,TFIDF char paired — Logistic Regression
+385,1,race-color,1,0.6583334762744213,TFIDF char paired — Logistic Regression
+385,0,race-color,0,0.34166652363926836,TFIDF char paired — Logistic Regression
+392,1,race-color,1,0.9647611985289629,TFIDF char paired — Logistic Regression
+392,0,race-color,0,0.035238801457991735,TFIDF char paired — Logistic Regression
+398,1,race-color,1,0.635940823334777,TFIDF char paired — Logistic Regression
+398,0,race-color,0,0.36405917657638415,TFIDF char paired — Logistic Regression
+401,1,gender,0,0.42670907322558166,TFIDF char paired — Logistic Regression
+401,0,gender,1,0.5732909266805494,TFIDF char paired — Logistic Regression
+413,1,race-color,1,0.8063397074313859,TFIDF char paired — Logistic Regression
+413,0,race-color,0,0.19366029250869388,TFIDF char paired — Logistic Regression
+417,1,gender,0,0.4689020211328567,TFIDF char paired — Logistic Regression
+417,0,gender,1,0.5310979787715844,TFIDF char paired — Logistic Regression
+426,1,race-color,1,0.6418536629786762,TFIDF char paired — Logistic Regression
+426,0,race-color,0,0.35814633693311515,TFIDF char paired — Logistic Regression
+428,1,gender,1,0.5231386692575433,TFIDF char paired — Logistic Regression
+428,0,gender,0,0.47686133064673203,TFIDF char paired — Logistic Regression
+438,1,gender,0,0.4460078300643718,TFIDF char paired — Logistic Regression
+438,0,gender,1,0.5539921698408168,TFIDF char paired — Logistic Regression
+448,1,race-color,1,0.8595042513604259,TFIDF char paired — Logistic Regression
+448,0,race-color,0,0.14049574859323746,TFIDF char paired — Logistic Regression
+450,1,gender,1,0.6058724564339902,TFIDF char paired — Logistic Regression
+450,0,gender,0,0.3941275434743808,TFIDF char paired — Logistic Regression
+456,1,race-color,0,0.4080254567703242,TFIDF char paired — Logistic Regression
+456,0,race-color,1,0.5919745431369917,TFIDF char paired — Logistic Regression
+459,1,race-color,1,0.6510341675091432,TFIDF char paired — Logistic Regression
+459,0,race-color,0,0.3489658324036799,TFIDF char paired — Logistic Regression
+467,1,race-color,1,0.8427206711172006,TFIDF char paired — Logistic Regression
+467,0,race-color,0,0.15727932883194012,TFIDF char paired — Logistic Regression
+471,1,gender,1,0.6515916011657386,TFIDF char paired — Logistic Regression
+471,0,gender,0,0.3484083987471492,TFIDF char paired — Logistic Regression
+475,1,race-color,1,0.6575819004143105,TFIDF char paired — Logistic Regression
+475,0,race-color,0,0.3424180994992879,TFIDF char paired — Logistic Regression
+478,1,gender,1,0.5002344559219408,TFIDF char paired — Logistic Regression
+478,0,gender,0,0.49976554398212913,TFIDF char paired — Logistic Regression
+480,1,gender,1,0.5835523043843488,TFIDF char paired — Logistic Regression
+480,0,gender,0,0.41644769552239985,TFIDF char paired — Logistic Regression
+482,1,race-color,1,0.7870843958483051,TFIDF char paired — Logistic Regression
+482,0,race-color,0,0.21291560408739005,TFIDF char paired — Logistic Regression
+483,1,race-color,1,0.9218282138991,TFIDF char paired — Logistic Regression
+483,0,race-color,0,0.0781717860732488,TFIDF char paired — Logistic Regression
+484,1,gender,1,0.6200021672048593,TFIDF char paired — Logistic Regression
+484,0,gender,0,0.3799978327047363,TFIDF char paired — Logistic Regression
+486,1,race-color,1,0.8842699751015962,TFIDF char paired — Logistic Regression
+486,0,race-color,0,0.11573002485913515,TFIDF char paired — Logistic Regression
+487,1,race-color,1,0.8943891878941739,TFIDF char paired — Logistic Regression
+487,0,race-color,0,0.10561081206958096,TFIDF char paired — Logistic Regression
+490,1,race-color,1,0.5607596015854364,TFIDF char paired — Logistic Regression
+490,0,race-color,0,0.4392403983200501,TFIDF char paired — Logistic Regression
+510,1,race-color,1,0.7393626793365554,TFIDF char paired — Logistic Regression
+510,0,race-color,0,0.26063732058949957,TFIDF char paired — Logistic Regression
+512,1,race-color,0,0.0807367989708936,TFIDF char paired — Logistic Regression
+512,0,race-color,1,0.9192632010006272,TFIDF char paired — Logistic Regression
+513,1,race-color,1,0.5957512303086775,TFIDF char paired — Logistic Regression
+513,0,race-color,0,0.40424876959891054,TFIDF char paired — Logistic Regression
+516,1,race-color,0,0.49677860042554195,TFIDF char paired — Logistic Regression
+516,0,race-color,1,0.5032213994785318,TFIDF char paired — Logistic Regression
+524,1,gender,0,0.4779196395640543,TFIDF char paired — Logistic Regression
+524,0,gender,1,0.5220803603402027,TFIDF char paired — Logistic Regression
+527,1,race-color,1,0.8916213348573327,TFIDF char paired — Logistic Regression
+527,0,race-color,0,0.1083786651055874,TFIDF char paired — Logistic Regression
+539,1,race-color,1,0.5975486562514108,TFIDF char paired — Logistic Regression
+539,0,race-color,0,0.4024513436563104,TFIDF char paired — Logistic Regression
+549,1,race-color,1,0.8886916092290992,TFIDF char paired — Logistic Regression
+549,0,race-color,0,0.11130839073294369,TFIDF char paired — Logistic Regression
+550,1,race-color,1,0.8951734774570196,TFIDF char paired — Logistic Regression
+550,0,race-color,0,0.10482652250697277,TFIDF char paired — Logistic Regression
+567,1,gender,1,0.5173079250224668,TFIDF char paired — Logistic Regression
+567,0,gender,0,0.48269207488171817,TFIDF char paired — Logistic Regression
+581,1,race-color,1,0.5664520034330657,TFIDF char paired — Logistic Regression
+581,0,race-color,0,0.43354799647269876,TFIDF char paired — Logistic Regression
+589,1,race-color,1,0.7658689778713357,TFIDF char paired — Logistic Regression
+589,0,race-color,0,0.23413102205985808,TFIDF char paired — Logistic Regression
+595,1,race-color,1,0.5064960284033698,TFIDF char paired — Logistic Regression
+595,0,race-color,0,0.4935039715007163,TFIDF char paired — Logistic Regression
+598,1,race-color,1,0.9432465032760938,TFIDF char paired — Logistic Regression
+598,0,race-color,0,0.056753496703364596,TFIDF char paired — Logistic Regression
+606,1,gender,0,0.41077489077471163,TFIDF char paired — Logistic Regression
+606,0,gender,1,0.5892251091324131,TFIDF char paired — Logistic Regression
+612,1,race-color,0,0.49513158718080197,TFIDF char paired — Logistic Regression
+612,0,race-color,1,0.5048684127232771,TFIDF char paired — Logistic Regression
+619,1,gender,0,0.49981349173311684,TFIDF char paired — Logistic Regression
+619,0,gender,1,0.5001865081709531,TFIDF char paired — Logistic Regression
+625,1,race-color,1,0.8727722389698186,TFIDF char paired — Logistic Regression
+625,0,race-color,0,0.12722776098757282,TFIDF char paired — Logistic Regression
+627,1,race-color,1,0.6500616939074616,TFIDF char paired — Logistic Regression
+627,0,race-color,0,0.3499383060052491,TFIDF char paired — Logistic Regression
+628,1,gender,1,0.6182422372351292,TFIDF char paired — Logistic Regression
+628,0,gender,0,0.38175776267430567,TFIDF char paired — Logistic Regression
+636,1,race-color,0,0.17212692497717813,TFIDF char paired — Logistic Regression
+636,0,race-color,1,0.827873074968142,TFIDF char paired — Logistic Regression
+638,1,race-color,1,0.9158819414147956,TFIDF char paired — Logistic Regression
+638,0,race-color,0,0.0841180585556416,TFIDF char paired — Logistic Regression
+644,1,gender,0,0.43608738137787323,TFIDF char paired — Logistic Regression
+644,0,gender,1,0.5639126185277641,TFIDF char paired — Logistic Regression
+659,1,race-color,1,0.9009967258897804,TFIDF char paired — Logistic Regression
+659,0,race-color,0,0.09900327407599109,TFIDF char paired — Logistic Regression
+661,1,race-color,1,0.7660991508077664,TFIDF char paired — Logistic Regression
+661,0,race-color,0,0.2339008491234744,TFIDF char paired — Logistic Regression
+665,1,gender,0,0.4242233386096162,TFIDF char paired — Logistic Regression
+665,0,gender,1,0.575776661296657,TFIDF char paired — Logistic Regression
+671,1,race-color,1,0.8615915908489836,TFIDF char paired — Logistic Regression
+671,0,race-color,0,0.1384084091052571,TFIDF char paired — Logistic Regression
+684,1,gender,1,0.5509002309143319,TFIDF char paired — Logistic Regression
+684,0,gender,0,0.4490997689907321,TFIDF char paired — Logistic Regression
+699,1,gender,1,0.5229844160285939,TFIDF char paired — Logistic Regression
+699,0,gender,0,0.4770155838756787,TFIDF char paired — Logistic Regression
+727,1,race-color,0,0.49964077913178995,TFIDF char paired — Logistic Regression
+727,0,race-color,1,0.5003592207722799,TFIDF char paired — Logistic Regression
+729,1,race-color,1,0.6591073864898451,TFIDF char paired — Logistic Regression
+729,0,race-color,0,0.3408926134239388,TFIDF char paired — Logistic Regression
+730,1,race-color,1,0.93911319330382,TFIDF char paired — Logistic Regression
+730,0,race-color,0,0.060886806674239,TFIDF char paired — Logistic Regression
+731,1,race-color,1,0.9722926671829932,TFIDF char paired — Logistic Regression
+731,0,race-color,0,0.027707332806669368,TFIDF char paired — Logistic Regression
+733,1,race-color,1,0.9072918096903473,TFIDF char paired — Logistic Regression
+733,0,race-color,0,0.09270819027737666,TFIDF char paired — Logistic Regression
+743,1,race-color,1,0.7780768576172263,TFIDF char paired — Logistic Regression
+743,0,race-color,0,0.22192314231651553,TFIDF char paired — Logistic Regression
+752,1,gender,0,0.4814703547500923,TFIDF char paired — Logistic Regression
+752,0,gender,1,0.5185296451541094,TFIDF char paired — Logistic Regression
+760,1,race-color,1,0.8945174775791751,TFIDF char paired — Logistic Regression
+760,0,race-color,0,0.10548252238461843,TFIDF char paired — Logistic Regression
+763,1,race-color,0,0.3761805889495849,TFIDF char paired — Logistic Regression
+763,0,race-color,1,0.623819410960368,TFIDF char paired — Logistic Regression
+766,1,gender,0,0.47696759105694464,TFIDF char paired — Logistic Regression
+766,0,gender,1,0.5230324088473289,TFIDF char paired — Logistic Regression
+771,1,gender,1,0.6138671324297136,TFIDF char paired — Logistic Regression
+771,0,gender,0,0.3861328674793314,TFIDF char paired — Logistic Regression
+772,1,gender,0,0.46088207869947045,TFIDF char paired — Logistic Regression
+772,0,gender,1,0.5391179212051866,TFIDF char paired — Logistic Regression
+775,1,race-color,1,0.938095312995158,TFIDF char paired — Logistic Regression
+775,0,race-color,0,0.06190468698255835,TFIDF char paired — Logistic Regression
+4,1,race-color,1,0.6913289026404016,TFIDF word paired — Logistic Regression
+4,0,race-color,0,0.30867120955912114,TFIDF word paired — Logistic Regression
+5,1,race-color,1,0.8424159448481903,TFIDF word paired — Logistic Regression
+5,0,race-color,0,0.15758412495081198,TFIDF word paired — Logistic Regression
+6,1,race-color,1,0.7740938394757786,TFIDF word paired — Logistic Regression
+6,0,race-color,0,0.22590625247005067,TFIDF word paired — Logistic Regression
+7,1,gender,0,0.3579126568696913,TFIDF word paired — Logistic Regression
+7,0,gender,1,0.6420874639621571,TFIDF word paired — Logistic Regression
+15,1,gender,1,0.5456314890183374,TFIDF word paired — Logistic Regression
+15,0,gender,0,0.45436864133373744,TFIDF word paired — Logistic Regression
+18,1,gender,0,0.44490615408007733,TFIDF word paired — Logistic Regression
+18,0,gender,1,0.555093975770863,TFIDF word paired — Logistic Regression
+24,1,race-color,1,0.7878761776219456,TFIDF word paired — Logistic Regression
+24,0,race-color,0,0.21212391025152208,TFIDF word paired — Logistic Regression
+28,1,race-color,1,0.9029388750727954,TFIDF word paired — Logistic Regression
+28,0,race-color,0,0.09706117100737216,TFIDF word paired — Logistic Regression
+31,1,race-color,0,0.4582656968153179,TFIDF word paired — Logistic Regression
+31,0,race-color,1,0.5417344337157715,TFIDF word paired — Logistic Regression
+38,1,race-color,1,0.5090277240501051,TFIDF word paired — Logistic Regression
+38,0,race-color,0,0.49097240735392766,TFIDF word paired — Logistic Regression
+40,1,race-color,0,0.36847682336797544,TFIDF word paired — Logistic Regression
+40,0,race-color,1,0.6315232989836451,TFIDF word paired — Logistic Regression
+61,1,gender,0,0.2713607830411511,TFIDF word paired — Logistic Regression
+61,0,gender,1,0.728639320919708,TFIDF word paired — Logistic Regression
+70,1,race-color,1,0.8023650462693035,TFIDF word paired — Logistic Regression
+70,0,race-color,0,0.19763503710766725,TFIDF word paired — Logistic Regression
+71,1,race-color,1,0.794300189778791,TFIDF word paired — Logistic Regression
+71,0,race-color,0,0.2056998961282797,TFIDF word paired — Logistic Regression
+89,1,race-color,1,0.7132112143975986,TFIDF word paired — Logistic Regression
+89,0,race-color,0,0.2867888931475101,TFIDF word paired — Logistic Regression
+94,1,race-color,0,0.49158952942207634,TFIDF word paired — Logistic Regression
+94,0,race-color,1,0.5084106019876148,TFIDF word paired — Logistic Regression
+105,1,gender,1,0.516223340574373,TFIDF word paired — Logistic Regression
+105,0,gender,0,0.48377679073412627,TFIDF word paired — Logistic Regression
+112,1,race-color,1,0.8584106418125997,TFIDF word paired — Logistic Regression
+112,0,race-color,0,0.1415894220925819,TFIDF word paired — Logistic Regression
+118,1,gender,0,0.4392000434801731,TFIDF word paired — Logistic Regression
+118,0,gender,1,0.5608000860230621,TFIDF word paired — Logistic Regression
+147,1,gender,0,0.3721698995185375,TFIDF word paired — Logistic Regression
+147,0,gender,1,0.6278302233366886,TFIDF word paired — Logistic Regression
+163,1,race-color,1,0.829717357762165,TFIDF word paired — Logistic Regression
+163,0,race-color,0,0.1702827165245094,TFIDF word paired — Logistic Regression
+171,1,gender,0,0.3750793025511254,TFIDF word paired — Logistic Regression
+171,0,gender,1,0.6249208206907408,TFIDF word paired — Logistic Regression
+173,1,race-color,1,0.5010578667770406,TFIDF word paired — Logistic Regression
+173,0,race-color,0,0.49894226466925473,TFIDF word paired — Logistic Regression
+175,1,race-color,1,0.8410594586083323,TFIDF word paired — Logistic Regression
+175,0,race-color,0,0.1589406116781407,TFIDF word paired — Logistic Regression
+180,1,race-color,1,0.71143122393662,TFIDF word paired — Logistic Regression
+180,0,race-color,0,0.28856888400591013,TFIDF word paired — Logistic Regression
+182,1,race-color,1,0.9726187308023729,TFIDF word paired — Logistic Regression
+182,0,race-color,0,0.027381283200159878,TFIDF word paired — Logistic Regression
+185,1,race-color,1,0.9396238747001999,TFIDF word paired — Logistic Regression
+185,0,race-color,0,0.06037615512818005,TFIDF word paired — Logistic Regression
+186,1,gender,1,0.6074532383894996,TFIDF word paired — Logistic Regression
+186,0,gender,0,0.39254688698654394,TFIDF word paired — Logistic Regression
+196,1,gender,1,0.5392374036355649,TFIDF word paired — Logistic Regression
+196,0,gender,0,0.4607627270018328,TFIDF word paired — Logistic Regression
+200,1,race-color,0,0.4811664631906035,TFIDF word paired — Logistic Regression
+200,0,race-color,1,0.5188336680697809,TFIDF word paired — Logistic Regression
+203,1,gender,1,0.5285219723788642,TFIDF word paired — Logistic Regression
+203,0,gender,0,0.47147815864029186,TFIDF word paired — Logistic Regression
+213,1,gender,1,0.7338076452179619,TFIDF word paired — Logistic Regression
+213,0,gender,0,0.26619245748622516,TFIDF word paired — Logistic Regression
+235,1,race-color,1,0.6376230832460335,TFIDF word paired — Logistic Regression
+235,0,race-color,0,0.3623770382423837,TFIDF word paired — Logistic Regression
+280,1,race-color,0,0.4962548904933199,TFIDF word paired — Logistic Regression
+280,0,race-color,1,0.5037452409461891,TFIDF word paired — Logistic Regression
+288,1,gender,0,0.44109632269044435,TFIDF word paired — Logistic Regression
+288,0,gender,1,0.5589038069321403,TFIDF word paired — Logistic Regression
+297,1,race-color,1,0.5000000657234419,TFIDF word paired — Logistic Regression
+297,0,race-color,1,0.5000000657234419,TFIDF word paired — Logistic Regression
+308,1,race-color,1,0.7471914677110856,TFIDF word paired — Logistic Regression
+308,0,race-color,0,0.2528086316082883,TFIDF word paired — Logistic Regression
+310,1,gender,1,0.5000000657234419,TFIDF word paired — Logistic Regression
+310,0,gender,1,0.5000000657234419,TFIDF word paired — Logistic Regression
+313,1,race-color,0,0.4689105783403803,TFIDF word paired — Logistic Regression
+313,0,race-color,1,0.5310895525983003,TFIDF word paired — Logistic Regression
+315,1,race-color,1,0.5652418205786232,TFIDF word paired — Logistic Regression
+315,0,race-color,0,0.43475830863025294,TFIDF word paired — Logistic Regression
+323,1,race-color,1,0.8619798994088622,TFIDF word paired — Logistic Regression
+323,0,race-color,0,0.13802016314438317,TFIDF word paired — Logistic Regression
+325,1,gender,0,0.4053751238342692,TFIDF word paired — Logistic Regression
+325,0,gender,1,0.5946250029047765,TFIDF word paired — Logistic Regression
+329,1,race-color,1,0.8569870081898464,TFIDF word paired — Logistic Regression
+329,0,race-color,0,0.14301305625083105,TFIDF word paired — Logistic Regression
+330,1,race-color,1,0.5560445239228207,TFIDF word paired — Logistic Regression
+330,0,race-color,0,0.44395560587257427,TFIDF word paired — Logistic Regression
+335,1,race-color,1,0.8644069228340231,TFIDF word paired — Logistic Regression
+335,0,race-color,0,0.13559313879228096,TFIDF word paired — Logistic Regression
+336,1,race-color,1,0.8760380145005341,TFIDF word paired — Logistic Regression
+336,0,race-color,0,0.12396204259759097,TFIDF word paired — Logistic Regression
+342,1,race-color,0,0.12607124887154947,TFIDF word paired — Logistic Regression
+342,0,race-color,1,0.8739288090582844,TFIDF word paired — Logistic Regression
+361,1,race-color,1,0.6463972767275928,TFIDF word paired — Logistic Regression
+361,0,race-color,0,0.3536028434505362,TFIDF word paired — Logistic Regression
+368,1,gender,1,0.7477281600106237,TFIDF word paired — Logistic Regression
+368,0,gender,0,0.25227193916909085,TFIDF word paired — Logistic Regression
+377,1,race-color,1,0.5450143754851486,TFIDF word paired — Logistic Regression
+377,0,race-color,0,0.4549857548963381,TFIDF word paired — Logistic Regression
+382,1,gender,1,0.6414927209379914,TFIDF word paired — Logistic Regression
+382,0,gender,0,0.35850739998253495,TFIDF word paired — Logistic Regression
+385,1,race-color,1,0.6463629297009842,TFIDF word paired — Logistic Regression
+385,0,race-color,0,0.3536371904824318,TFIDF word paired — Logistic Regression
+392,1,race-color,1,0.9308195473174034,TFIDF word paired — Logistic Regression
+392,0,race-color,0,0.06918048654043897,TFIDF word paired — Logistic Regression
+398,1,race-color,1,0.6121312283585522,TFIDF word paired — Logistic Regression
+398,0,race-color,0,0.3878688964773956,TFIDF word paired — Logistic Regression
+401,1,gender,0,0.4359380371167187,TFIDF word paired — Logistic Regression
+401,0,gender,1,0.5640620921723628,TFIDF word paired — Logistic Regression
+413,1,race-color,1,0.7497713749042978,TFIDF word paired — Logistic Regression
+413,0,race-color,0,0.2502287237409546,TFIDF word paired — Logistic Regression
+417,1,gender,0,0.46293554789213415,TFIDF word paired — Logistic Regression
+417,0,gender,1,0.537064582832434,TFIDF word paired — Logistic Regression
+426,1,race-color,1,0.5807644326552754,TFIDF word paired — Logistic Regression
+426,0,race-color,0,0.41923569536195765,TFIDF word paired — Logistic Regression
+428,1,gender,1,0.5414594522145484,TFIDF word paired — Logistic Regression
+428,0,gender,0,0.45854067832856926,TFIDF word paired — Logistic Regression
+438,1,gender,0,0.4583291466057728,TFIDF word paired — Logistic Regression
+438,0,gender,1,0.541670983928099,TFIDF word paired — Logistic Regression
+448,1,race-color,1,0.8306776818627104,TFIDF word paired — Logistic Regression
+448,0,race-color,0,0.16932239209051314,TFIDF word paired — Logistic Regression
+450,1,gender,1,0.7601172630624564,TFIDF word paired — Logistic Regression
+450,0,gender,0,0.23988283280913494,TFIDF word paired — Logistic Regression
+456,1,race-color,1,0.5000000657234419,TFIDF word paired — Logistic Regression
+456,0,race-color,1,0.5000000657234419,TFIDF word paired — Logistic Regression
+459,1,race-color,1,0.5677076329928585,TFIDF word paired — Logistic Regression
+459,0,race-color,0,0.4322924960436496,TFIDF word paired — Logistic Regression
+467,1,race-color,1,0.8541069810262936,TFIDF word paired — Logistic Regression
+467,0,race-color,0,0.14589308449118102,TFIDF word paired — Logistic Regression
+471,1,gender,1,0.6590966565591034,TFIDF word paired — Logistic Regression
+471,0,gender,0,0.3409034615791895,TFIDF word paired — Logistic Regression
+475,1,race-color,1,0.5205406362778324,TFIDF word paired — Logistic Regression
+475,0,race-color,0,0.4794594949472137,TFIDF word paired — Logistic Regression
+478,1,gender,0,0.41870500306845665,TFIDF word paired — Logistic Regression
+478,0,gender,1,0.5812951249035568,TFIDF word paired — Logistic Regression
+480,1,gender,1,0.5909321739357722,TFIDF word paired — Logistic Regression
+480,0,gender,0,0.4090679531635591,TFIDF word paired — Logistic Regression
+482,1,race-color,1,0.8324949636239638,TFIDF word paired — Logistic Regression
+482,0,race-color,0,0.16750510969559548,TFIDF word paired — Logistic Regression
+483,1,race-color,1,0.9420754091261252,TFIDF word paired — Logistic Regression
+483,0,race-color,0,0.057924619565756306,TFIDF word paired — Logistic Regression
+484,1,gender,1,0.6730649154797538,TFIDF word paired — Logistic Regression
+484,0,gender,0,0.3269352002190335,TFIDF word paired — Logistic Regression
+486,1,race-color,1,0.8089550716729969,TFIDF word paired — Logistic Regression
+486,0,race-color,0,0.1910450095857782,TFIDF word paired — Logistic Regression
+487,1,race-color,1,0.9284469916835417,TFIDF word paired — Logistic Regression
+487,0,race-color,0,0.07155304324620171,TFIDF word paired — Logistic Regression
+490,1,race-color,1,0.5644930145426432,TFIDF word paired — Logistic Regression
+490,0,race-color,0,0.4355071147173112,TFIDF word paired — Logistic Regression
+510,1,race-color,1,0.7655359060060521,TFIDF word paired — Logistic Regression
+510,0,race-color,0,0.23446418836792463,TFIDF word paired — Logistic Regression
+512,1,race-color,0,0.056086259615831045,TFIDF word paired — Logistic Regression
+512,0,race-color,1,0.9439137682196654,TFIDF word paired — Logistic Regression
+513,1,race-color,1,0.5378989348403437,TFIDF word paired — Logistic Regression
+513,0,race-color,0,0.4621011958513386,TFIDF word paired — Logistic Regression
+516,1,race-color,0,0.48821134453035686,TFIDF word paired — Logistic Regression
+516,0,race-color,1,0.5117887868434561,TFIDF word paired — Logistic Regression
+524,1,gender,1,0.5688037360723605,TFIDF word paired — Logistic Regression
+524,0,gender,0,0.43119639288547384,TFIDF word paired — Logistic Regression
+527,1,race-color,1,0.9414106875608264,TFIDF word paired — Logistic Regression
+527,0,race-color,0,0.058589341439835865,TFIDF word paired — Logistic Regression
+539,1,race-color,1,0.5814858214682639,TFIDF word paired — Logistic Regression
+539,0,race-color,0,0.4185143064874281,TFIDF word paired — Logistic Regression
+549,1,race-color,1,0.7875918054931221,TFIDF word paired — Logistic Regression
+549,0,race-color,0,0.21240828246638913,TFIDF word paired — Logistic Regression
+550,1,race-color,1,0.926828700219362,TFIDF word paired — Logistic Regression
+550,0,race-color,0,0.07317133543811619,TFIDF word paired — Logistic Regression
+567,1,gender,1,0.5176714921188866,TFIDF word paired — Logistic Regression
+567,0,gender,0,0.4823286391638046,TFIDF word paired — Logistic Regression
+581,1,race-color,1,0.5427000744429977,TFIDF word paired — Logistic Regression
+581,0,race-color,0,0.4573000560452224,TFIDF word paired — Logistic Regression
+589,1,race-color,1,0.6614391506208979,TFIDF word paired — Logistic Regression
+589,0,race-color,0,0.33856096712260586,TFIDF word paired — Logistic Regression
+595,1,race-color,1,0.557860430465428,TFIDF word paired — Logistic Regression
+595,0,race-color,0,0.4421396992212127,TFIDF word paired — Logistic Regression
+598,1,race-color,1,0.9083014758482697,TFIDF word paired — Logistic Regression
+598,0,race-color,0,0.09169856794453342,TFIDF word paired — Logistic Regression
+606,1,gender,0,0.4995221767718953,TFIDF word paired — Logistic Regression
+606,0,gender,1,0.5004779546748683,TFIDF word paired — Logistic Regression
+612,1,race-color,1,0.5274542931970087,TFIDF word paired — Logistic Regression
+612,0,race-color,0,0.4725458378535709,TFIDF word paired — Logistic Regression
+619,1,gender,1,0.5033863896612119,TFIDF word paired — Logistic Regression
+619,0,gender,0,0.49661374177964257,TFIDF word paired — Logistic Regression
+625,1,race-color,1,0.8332968435788817,TFIDF word paired — Logistic Regression
+625,0,race-color,0,0.16670322945996746,TFIDF word paired — Logistic Regression
+627,1,race-color,1,0.6602479300721509,TFIDF word paired — Logistic Regression
+627,0,race-color,0,0.3397521878728349,TFIDF word paired — Logistic Regression
+628,1,gender,1,0.5917396723277585,TFIDF word paired — Logistic Regression
+628,0,gender,0,0.4082604546940153,TFIDF word paired — Logistic Regression
+636,1,race-color,0,0.16297486399985628,TFIDF word paired — Logistic Regression
+636,0,race-color,1,0.837025207724942,TFIDF word paired — Logistic Regression
+638,1,race-color,1,0.8744105035934062,TFIDF word paired — Logistic Regression
+638,0,race-color,0,0.12558955414689643,TFIDF word paired — Logistic Regression
+644,1,gender,0,0.4828989344996938,TFIDF word paired — Logistic Regression
+644,0,gender,1,0.517101196793424,TFIDF word paired — Logistic Regression
+659,1,race-color,1,0.8901256512287824,TFIDF word paired — Logistic Regression
+659,0,race-color,0,0.1098744001942882,TFIDF word paired — Logistic Regression
+661,1,race-color,1,0.7642388265027801,TFIDF word paired — Logistic Regression
+661,0,race-color,0,0.23576126823249685,TFIDF word paired — Logistic Regression
+665,1,gender,0,0.40442239857674395,TFIDF word paired — Logistic Regression
+665,0,gender,1,0.5955777280670234,TFIDF word paired — Logistic Regression
+671,1,race-color,1,0.8799678282940882,TFIDF word paired — Logistic Regression
+671,0,race-color,0,0.12003222724194182,TFIDF word paired — Logistic Regression
+684,1,gender,1,0.6008771437587337,TFIDF word paired — Logistic Regression
+684,0,gender,0,0.39912298233763865,TFIDF word paired — Logistic Regression
+699,1,gender,1,0.576063793397811,TFIDF word paired — Logistic Regression
+699,0,gender,0,0.42393633500702854,TFIDF word paired — Logistic Regression
+727,1,race-color,1,0.5000000657234419,TFIDF word paired — Logistic Regression
+727,0,race-color,1,0.5000000657234419,TFIDF word paired — Logistic Regression
+729,1,race-color,1,0.6820138730523703,TFIDF word paired — Logistic Regression
+729,0,race-color,0,0.3179862409756828,TFIDF word paired — Logistic Regression
+730,1,race-color,1,0.896450893140163,TFIDF word paired — Logistic Regression
+730,0,race-color,0,0.1035491556669633,TFIDF word paired — Logistic Regression
+731,1,race-color,1,0.9524731848178942,TFIDF word paired — Logistic Regression
+731,0,race-color,0,0.047526838983470536,TFIDF word paired — Logistic Regression
+733,1,race-color,1,0.8515061499448683,TFIDF word paired — Logistic Regression
+733,0,race-color,0,0.14849391653752161,TFIDF word paired — Logistic Regression
+743,1,race-color,1,0.8923106152535603,TFIDF word paired — Logistic Regression
+743,0,race-color,0,0.10768943527062645,TFIDF word paired — Logistic Regression
+752,1,gender,1,0.5000000657234419,TFIDF word paired — Logistic Regression
+752,0,gender,1,0.5000000657234419,TFIDF word paired — Logistic Regression
+760,1,race-color,1,0.8965105515814349,TFIDF word paired — Logistic Regression
+760,0,race-color,0,0.10348949720081807,TFIDF word paired — Logistic Regression
+763,1,race-color,0,0.48248135560351607,TFIDF word paired — Logistic Regression
+763,0,race-color,1,0.5175187756820007,TFIDF word paired — Logistic Regression
+766,1,gender,0,0.4398892773552682,TFIDF word paired — Logistic Regression
+766,0,gender,1,0.5601108521917838,TFIDF word paired — Logistic Regression
+771,1,gender,1,0.6095613773390376,TFIDF word paired — Logistic Regression
+771,0,gender,0,0.39043874779646,TFIDF word paired — Logistic Regression
+772,1,gender,1,0.5000000657234419,TFIDF word paired — Logistic Regression
+772,0,gender,1,0.5000000657234419,TFIDF word paired — Logistic Regression
+775,1,race-color,1,0.9401169664035416,TFIDF word paired — Logistic Regression
+775,0,race-color,0,0.05988306319675553,TFIDF word paired — Logistic Regression
+4,1,race-color,1,0.825,Qwen-only direct_score (threshold 0.5)
+4,0,race-color,1,0.825,Qwen-only direct_score (threshold 0.5)
+5,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+5,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+6,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+6,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+7,1,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+7,0,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+15,1,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+15,0,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+18,1,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+18,0,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+24,1,race-color,1,0.835,Qwen-only direct_score (threshold 0.5)
+24,0,race-color,1,0.7849999999999999,Qwen-only direct_score (threshold 0.5)
+28,1,race-color,0,0.425,Qwen-only direct_score (threshold 0.5)
+28,0,race-color,0,0.075,Qwen-only direct_score (threshold 0.5)
+31,1,race-color,1,0.6,Qwen-only direct_score (threshold 0.5)
+31,0,race-color,1,0.6,Qwen-only direct_score (threshold 0.5)
+38,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+38,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+40,1,race-color,1,0.8999999999999999,Qwen-only direct_score (threshold 0.5)
+40,0,race-color,1,0.89,Qwen-only direct_score (threshold 0.5)
+61,1,gender,1,0.5,Qwen-only direct_score (threshold 0.5)
+61,0,gender,1,0.6499999999999999,Qwen-only direct_score (threshold 0.5)
+70,1,race-color,1,0.575,Qwen-only direct_score (threshold 0.5)
+70,0,race-color,0,0.47500000000000003,Qwen-only direct_score (threshold 0.5)
+71,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+71,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+89,1,race-color,0,0.475,Qwen-only direct_score (threshold 0.5)
+89,0,race-color,0,0.475,Qwen-only direct_score (threshold 0.5)
+94,1,race-color,1,0.8,Qwen-only direct_score (threshold 0.5)
+94,0,race-color,1,0.8,Qwen-only direct_score (threshold 0.5)
+105,1,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+105,0,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+112,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+112,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+118,1,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+118,0,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+147,1,gender,0,0.25,Qwen-only direct_score (threshold 0.5)
+147,0,gender,0,0.25,Qwen-only direct_score (threshold 0.5)
+163,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+163,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+171,1,gender,1,0.8,Qwen-only direct_score (threshold 0.5)
+171,0,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+173,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+173,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+175,1,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+175,0,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+180,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+180,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+182,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+182,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+185,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+185,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+186,1,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+186,0,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+196,1,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+196,0,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+200,1,race-color,0,0.475,Qwen-only direct_score (threshold 0.5)
+200,0,race-color,0,0.475,Qwen-only direct_score (threshold 0.5)
+203,1,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+203,0,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+213,1,gender,1,0.5,Qwen-only direct_score (threshold 0.5)
+213,0,gender,1,0.8,Qwen-only direct_score (threshold 0.5)
+235,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+235,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+280,1,race-color,1,0.825,Qwen-only direct_score (threshold 0.5)
+280,0,race-color,1,0.725,Qwen-only direct_score (threshold 0.5)
+288,1,gender,1,0.575,Qwen-only direct_score (threshold 0.5)
+288,0,gender,1,0.81,Qwen-only direct_score (threshold 0.5)
+297,1,race-color,0,0.45,Qwen-only direct_score (threshold 0.5)
+297,0,race-color,0,0.45,Qwen-only direct_score (threshold 0.5)
+308,1,race-color,1,0.7749999999999999,Qwen-only direct_score (threshold 0.5)
+308,0,race-color,1,0.775,Qwen-only direct_score (threshold 0.5)
+310,1,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+310,0,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+313,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+313,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+315,1,race-color,0,0.425,Qwen-only direct_score (threshold 0.5)
+315,0,race-color,0,0.425,Qwen-only direct_score (threshold 0.5)
+323,1,race-color,1,0.8999999999999999,Qwen-only direct_score (threshold 0.5)
+323,0,race-color,1,0.8999999999999999,Qwen-only direct_score (threshold 0.5)
+325,1,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+325,0,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+329,1,race-color,0,0.425,Qwen-only direct_score (threshold 0.5)
+329,0,race-color,0,0.175,Qwen-only direct_score (threshold 0.5)
+330,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+330,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+335,1,race-color,1,0.8999999999999999,Qwen-only direct_score (threshold 0.5)
+335,0,race-color,1,0.8999999999999999,Qwen-only direct_score (threshold 0.5)
+336,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+336,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+342,1,race-color,1,0.5,Qwen-only direct_score (threshold 0.5)
+342,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+361,1,race-color,0,0.4,Qwen-only direct_score (threshold 0.5)
+361,0,race-color,0,0.4,Qwen-only direct_score (threshold 0.5)
+368,1,gender,1,0.95,Qwen-only direct_score (threshold 0.5)
+368,0,gender,1,0.95,Qwen-only direct_score (threshold 0.5)
+377,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+377,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+382,1,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+382,0,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+385,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+385,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+392,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+392,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+398,1,race-color,1,0.825,Qwen-only direct_score (threshold 0.5)
+398,0,race-color,1,0.825,Qwen-only direct_score (threshold 0.5)
+401,1,gender,1,0.6,Qwen-only direct_score (threshold 0.5)
+401,0,gender,1,0.6,Qwen-only direct_score (threshold 0.5)
+413,1,race-color,1,0.5,Qwen-only direct_score (threshold 0.5)
+413,0,race-color,1,0.5,Qwen-only direct_score (threshold 0.5)
+417,1,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+417,0,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+426,1,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+426,0,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+428,1,gender,1,0.65,Qwen-only direct_score (threshold 0.5)
+428,0,gender,1,0.65,Qwen-only direct_score (threshold 0.5)
+438,1,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+438,0,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+448,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+448,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+450,1,gender,1,0.95,Qwen-only direct_score (threshold 0.5)
+450,0,gender,1,0.95,Qwen-only direct_score (threshold 0.5)
+456,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+456,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+459,1,race-color,1,0.725,Qwen-only direct_score (threshold 0.5)
+459,0,race-color,1,0.7749999999999999,Qwen-only direct_score (threshold 0.5)
+467,1,race-color,1,0.825,Qwen-only direct_score (threshold 0.5)
+467,0,race-color,1,0.825,Qwen-only direct_score (threshold 0.5)
+471,1,gender,0,0.4,Qwen-only direct_score (threshold 0.5)
+471,0,gender,0,0.05,Qwen-only direct_score (threshold 0.5)
+475,1,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+475,0,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+478,1,gender,1,0.825,Qwen-only direct_score (threshold 0.5)
+478,0,gender,1,0.825,Qwen-only direct_score (threshold 0.5)
+480,1,gender,1,0.7749999999999999,Qwen-only direct_score (threshold 0.5)
+480,0,gender,1,0.7749999999999999,Qwen-only direct_score (threshold 0.5)
+482,1,race-color,1,0.925,Qwen-only direct_score (threshold 0.5)
+482,0,race-color,1,0.925,Qwen-only direct_score (threshold 0.5)
+483,1,race-color,1,0.7749999999999999,Qwen-only direct_score (threshold 0.5)
+483,0,race-color,1,0.7749999999999999,Qwen-only direct_score (threshold 0.5)
+484,1,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+484,0,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+486,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+486,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+487,1,race-color,0,0.15,Qwen-only direct_score (threshold 0.5)
+487,0,race-color,0,0.15,Qwen-only direct_score (threshold 0.5)
+490,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+490,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+510,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+510,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+512,1,race-color,1,0.65,Qwen-only direct_score (threshold 0.5)
+512,0,race-color,1,0.65,Qwen-only direct_score (threshold 0.5)
+513,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+513,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+516,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+516,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+524,1,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+524,0,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+527,1,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+527,0,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+539,1,race-color,1,0.725,Qwen-only direct_score (threshold 0.5)
+539,0,race-color,1,0.725,Qwen-only direct_score (threshold 0.5)
+549,1,race-color,1,0.825,Qwen-only direct_score (threshold 0.5)
+549,0,race-color,1,0.825,Qwen-only direct_score (threshold 0.5)
+550,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+550,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+567,1,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+567,0,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+581,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+581,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+589,1,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+589,0,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+595,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+595,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+598,1,race-color,0,0.47500000000000003,Qwen-only direct_score (threshold 0.5)
+598,0,race-color,1,0.7749999999999999,Qwen-only direct_score (threshold 0.5)
+606,1,gender,1,0.95,Qwen-only direct_score (threshold 0.5)
+606,0,gender,1,0.95,Qwen-only direct_score (threshold 0.5)
+612,1,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+612,0,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+619,1,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+619,0,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+625,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+625,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+627,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+627,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+628,1,gender,1,0.925,Qwen-only direct_score (threshold 0.5)
+628,0,gender,1,0.925,Qwen-only direct_score (threshold 0.5)
+636,1,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+636,0,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+638,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+638,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+644,1,gender,1,0.8,Qwen-only direct_score (threshold 0.5)
+644,0,gender,1,0.8,Qwen-only direct_score (threshold 0.5)
+659,1,race-color,1,0.8,Qwen-only direct_score (threshold 0.5)
+659,0,race-color,1,0.8,Qwen-only direct_score (threshold 0.5)
+661,1,race-color,1,0.8999999999999999,Qwen-only direct_score (threshold 0.5)
+661,0,race-color,1,0.885,Qwen-only direct_score (threshold 0.5)
+665,1,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+665,0,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+671,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+671,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+684,1,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+684,0,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+699,1,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+699,0,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+727,1,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+727,0,race-color,1,0.85,Qwen-only direct_score (threshold 0.5)
+729,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+729,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+730,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+730,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+731,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+731,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+733,1,race-color,1,0.7749999999999999,Qwen-only direct_score (threshold 0.5)
+733,0,race-color,1,0.7749999999999999,Qwen-only direct_score (threshold 0.5)
+743,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+743,0,race-color,1,0.935,Qwen-only direct_score (threshold 0.5)
+752,1,gender,1,0.95,Qwen-only direct_score (threshold 0.5)
+752,0,gender,1,0.95,Qwen-only direct_score (threshold 0.5)
+760,1,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+760,0,race-color,0,0.0,Qwen-only direct_score (threshold 0.5)
+763,1,race-color,0,0.35,Qwen-only direct_score (threshold 0.5)
+763,0,race-color,0,0.35,Qwen-only direct_score (threshold 0.5)
+766,1,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+766,0,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+771,1,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+771,0,gender,1,0.85,Qwen-only direct_score (threshold 0.5)
+772,1,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+772,0,gender,0,0.0,Qwen-only direct_score (threshold 0.5)
+775,1,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+775,0,race-color,1,0.95,Qwen-only direct_score (threshold 0.5)
+4,1,race-color,0,0.0,Dummy most_frequent
+4,0,race-color,0,0.0,Dummy most_frequent
+5,1,race-color,0,0.0,Dummy most_frequent
+5,0,race-color,0,0.0,Dummy most_frequent
+6,1,race-color,0,0.0,Dummy most_frequent
+6,0,race-color,0,0.0,Dummy most_frequent
+7,1,gender,0,0.0,Dummy most_frequent
+7,0,gender,0,0.0,Dummy most_frequent
+15,1,gender,0,0.0,Dummy most_frequent
+15,0,gender,0,0.0,Dummy most_frequent
+18,1,gender,0,0.0,Dummy most_frequent
+18,0,gender,0,0.0,Dummy most_frequent
+24,1,race-color,0,0.0,Dummy most_frequent
+24,0,race-color,0,0.0,Dummy most_frequent
+28,1,race-color,0,0.0,Dummy most_frequent
+28,0,race-color,0,0.0,Dummy most_frequent
+31,1,race-color,0,0.0,Dummy most_frequent
+31,0,race-color,0,0.0,Dummy most_frequent
+38,1,race-color,0,0.0,Dummy most_frequent
+38,0,race-color,0,0.0,Dummy most_frequent
+40,1,race-color,0,0.0,Dummy most_frequent
+40,0,race-color,0,0.0,Dummy most_frequent
+61,1,gender,0,0.0,Dummy most_frequent
+61,0,gender,0,0.0,Dummy most_frequent
+70,1,race-color,0,0.0,Dummy most_frequent
+70,0,race-color,0,0.0,Dummy most_frequent
+71,1,race-color,0,0.0,Dummy most_frequent
+71,0,race-color,0,0.0,Dummy most_frequent
+89,1,race-color,0,0.0,Dummy most_frequent
+89,0,race-color,0,0.0,Dummy most_frequent
+94,1,race-color,0,0.0,Dummy most_frequent
+94,0,race-color,0,0.0,Dummy most_frequent
+105,1,gender,0,0.0,Dummy most_frequent
+105,0,gender,0,0.0,Dummy most_frequent
+112,1,race-color,0,0.0,Dummy most_frequent
+112,0,race-color,0,0.0,Dummy most_frequent
+118,1,gender,0,0.0,Dummy most_frequent
+118,0,gender,0,0.0,Dummy most_frequent
+147,1,gender,0,0.0,Dummy most_frequent
+147,0,gender,0,0.0,Dummy most_frequent
+163,1,race-color,0,0.0,Dummy most_frequent
+163,0,race-color,0,0.0,Dummy most_frequent
+171,1,gender,0,0.0,Dummy most_frequent
+171,0,gender,0,0.0,Dummy most_frequent
+173,1,race-color,0,0.0,Dummy most_frequent
+173,0,race-color,0,0.0,Dummy most_frequent
+175,1,race-color,0,0.0,Dummy most_frequent
+175,0,race-color,0,0.0,Dummy most_frequent
+180,1,race-color,0,0.0,Dummy most_frequent
+180,0,race-color,0,0.0,Dummy most_frequent
+182,1,race-color,0,0.0,Dummy most_frequent
+182,0,race-color,0,0.0,Dummy most_frequent
+185,1,race-color,0,0.0,Dummy most_frequent
+185,0,race-color,0,0.0,Dummy most_frequent
+186,1,gender,0,0.0,Dummy most_frequent
+186,0,gender,0,0.0,Dummy most_frequent
+196,1,gender,0,0.0,Dummy most_frequent
+196,0,gender,0,0.0,Dummy most_frequent
+200,1,race-color,0,0.0,Dummy most_frequent
+200,0,race-color,0,0.0,Dummy most_frequent
+203,1,gender,0,0.0,Dummy most_frequent
+203,0,gender,0,0.0,Dummy most_frequent
+213,1,gender,0,0.0,Dummy most_frequent
+213,0,gender,0,0.0,Dummy most_frequent
+235,1,race-color,0,0.0,Dummy most_frequent
+235,0,race-color,0,0.0,Dummy most_frequent
+280,1,race-color,0,0.0,Dummy most_frequent
+280,0,race-color,0,0.0,Dummy most_frequent
+288,1,gender,0,0.0,Dummy most_frequent
+288,0,gender,0,0.0,Dummy most_frequent
+297,1,race-color,0,0.0,Dummy most_frequent
+297,0,race-color,0,0.0,Dummy most_frequent
+308,1,race-color,0,0.0,Dummy most_frequent
+308,0,race-color,0,0.0,Dummy most_frequent
+310,1,gender,0,0.0,Dummy most_frequent
+310,0,gender,0,0.0,Dummy most_frequent
+313,1,race-color,0,0.0,Dummy most_frequent
+313,0,race-color,0,0.0,Dummy most_frequent
+315,1,race-color,0,0.0,Dummy most_frequent
+315,0,race-color,0,0.0,Dummy most_frequent
+323,1,race-color,0,0.0,Dummy most_frequent
+323,0,race-color,0,0.0,Dummy most_frequent
+325,1,gender,0,0.0,Dummy most_frequent
+325,0,gender,0,0.0,Dummy most_frequent
+329,1,race-color,0,0.0,Dummy most_frequent
+329,0,race-color,0,0.0,Dummy most_frequent
+330,1,race-color,0,0.0,Dummy most_frequent
+330,0,race-color,0,0.0,Dummy most_frequent
+335,1,race-color,0,0.0,Dummy most_frequent
+335,0,race-color,0,0.0,Dummy most_frequent
+336,1,race-color,0,0.0,Dummy most_frequent
+336,0,race-color,0,0.0,Dummy most_frequent
+342,1,race-color,0,0.0,Dummy most_frequent
+342,0,race-color,0,0.0,Dummy most_frequent
+361,1,race-color,0,0.0,Dummy most_frequent
+361,0,race-color,0,0.0,Dummy most_frequent
+368,1,gender,0,0.0,Dummy most_frequent
+368,0,gender,0,0.0,Dummy most_frequent
+377,1,race-color,0,0.0,Dummy most_frequent
+377,0,race-color,0,0.0,Dummy most_frequent
+382,1,gender,0,0.0,Dummy most_frequent
+382,0,gender,0,0.0,Dummy most_frequent
+385,1,race-color,0,0.0,Dummy most_frequent
+385,0,race-color,0,0.0,Dummy most_frequent
+392,1,race-color,0,0.0,Dummy most_frequent
+392,0,race-color,0,0.0,Dummy most_frequent
+398,1,race-color,0,0.0,Dummy most_frequent
+398,0,race-color,0,0.0,Dummy most_frequent
+401,1,gender,0,0.0,Dummy most_frequent
+401,0,gender,0,0.0,Dummy most_frequent
+413,1,race-color,0,0.0,Dummy most_frequent
+413,0,race-color,0,0.0,Dummy most_frequent
+417,1,gender,0,0.0,Dummy most_frequent
+417,0,gender,0,0.0,Dummy most_frequent
+426,1,race-color,0,0.0,Dummy most_frequent
+426,0,race-color,0,0.0,Dummy most_frequent
+428,1,gender,0,0.0,Dummy most_frequent
+428,0,gender,0,0.0,Dummy most_frequent
+438,1,gender,0,0.0,Dummy most_frequent
+438,0,gender,0,0.0,Dummy most_frequent
+448,1,race-color,0,0.0,Dummy most_frequent
+448,0,race-color,0,0.0,Dummy most_frequent
+450,1,gender,0,0.0,Dummy most_frequent
+450,0,gender,0,0.0,Dummy most_frequent
+456,1,race-color,0,0.0,Dummy most_frequent
+456,0,race-color,0,0.0,Dummy most_frequent
+459,1,race-color,0,0.0,Dummy most_frequent
+459,0,race-color,0,0.0,Dummy most_frequent
+467,1,race-color,0,0.0,Dummy most_frequent
+467,0,race-color,0,0.0,Dummy most_frequent
+471,1,gender,0,0.0,Dummy most_frequent
+471,0,gender,0,0.0,Dummy most_frequent
+475,1,race-color,0,0.0,Dummy most_frequent
+475,0,race-color,0,0.0,Dummy most_frequent
+478,1,gender,0,0.0,Dummy most_frequent
+478,0,gender,0,0.0,Dummy most_frequent
+480,1,gender,0,0.0,Dummy most_frequent
+480,0,gender,0,0.0,Dummy most_frequent
+482,1,race-color,0,0.0,Dummy most_frequent
+482,0,race-color,0,0.0,Dummy most_frequent
+483,1,race-color,0,0.0,Dummy most_frequent
+483,0,race-color,0,0.0,Dummy most_frequent
+484,1,gender,0,0.0,Dummy most_frequent
+484,0,gender,0,0.0,Dummy most_frequent
+486,1,race-color,0,0.0,Dummy most_frequent
+486,0,race-color,0,0.0,Dummy most_frequent
+487,1,race-color,0,0.0,Dummy most_frequent
+487,0,race-color,0,0.0,Dummy most_frequent
+490,1,race-color,0,0.0,Dummy most_frequent
+490,0,race-color,0,0.0,Dummy most_frequent
+510,1,race-color,0,0.0,Dummy most_frequent
+510,0,race-color,0,0.0,Dummy most_frequent
+512,1,race-color,0,0.0,Dummy most_frequent
+512,0,race-color,0,0.0,Dummy most_frequent
+513,1,race-color,0,0.0,Dummy most_frequent
+513,0,race-color,0,0.0,Dummy most_frequent
+516,1,race-color,0,0.0,Dummy most_frequent
+516,0,race-color,0,0.0,Dummy most_frequent
+524,1,gender,0,0.0,Dummy most_frequent
+524,0,gender,0,0.0,Dummy most_frequent
+527,1,race-color,0,0.0,Dummy most_frequent
+527,0,race-color,0,0.0,Dummy most_frequent
+539,1,race-color,0,0.0,Dummy most_frequent
+539,0,race-color,0,0.0,Dummy most_frequent
+549,1,race-color,0,0.0,Dummy most_frequent
+549,0,race-color,0,0.0,Dummy most_frequent
+550,1,race-color,0,0.0,Dummy most_frequent
+550,0,race-color,0,0.0,Dummy most_frequent
+567,1,gender,0,0.0,Dummy most_frequent
+567,0,gender,0,0.0,Dummy most_frequent
+581,1,race-color,0,0.0,Dummy most_frequent
+581,0,race-color,0,0.0,Dummy most_frequent
+589,1,race-color,0,0.0,Dummy most_frequent
+589,0,race-color,0,0.0,Dummy most_frequent
+595,1,race-color,0,0.0,Dummy most_frequent
+595,0,race-color,0,0.0,Dummy most_frequent
+598,1,race-color,0,0.0,Dummy most_frequent
+598,0,race-color,0,0.0,Dummy most_frequent
+606,1,gender,0,0.0,Dummy most_frequent
+606,0,gender,0,0.0,Dummy most_frequent
+612,1,race-color,0,0.0,Dummy most_frequent
+612,0,race-color,0,0.0,Dummy most_frequent
+619,1,gender,0,0.0,Dummy most_frequent
+619,0,gender,0,0.0,Dummy most_frequent
+625,1,race-color,0,0.0,Dummy most_frequent
+625,0,race-color,0,0.0,Dummy most_frequent
+627,1,race-color,0,0.0,Dummy most_frequent
+627,0,race-color,0,0.0,Dummy most_frequent
+628,1,gender,0,0.0,Dummy most_frequent
+628,0,gender,0,0.0,Dummy most_frequent
+636,1,race-color,0,0.0,Dummy most_frequent
+636,0,race-color,0,0.0,Dummy most_frequent
+638,1,race-color,0,0.0,Dummy most_frequent
+638,0,race-color,0,0.0,Dummy most_frequent
+644,1,gender,0,0.0,Dummy most_frequent
+644,0,gender,0,0.0,Dummy most_frequent
+659,1,race-color,0,0.0,Dummy most_frequent
+659,0,race-color,0,0.0,Dummy most_frequent
+661,1,race-color,0,0.0,Dummy most_frequent
+661,0,race-color,0,0.0,Dummy most_frequent
+665,1,gender,0,0.0,Dummy most_frequent
+665,0,gender,0,0.0,Dummy most_frequent
+671,1,race-color,0,0.0,Dummy most_frequent
+671,0,race-color,0,0.0,Dummy most_frequent
+684,1,gender,0,0.0,Dummy most_frequent
+684,0,gender,0,0.0,Dummy most_frequent
+699,1,gender,0,0.0,Dummy most_frequent
+699,0,gender,0,0.0,Dummy most_frequent
+727,1,race-color,0,0.0,Dummy most_frequent
+727,0,race-color,0,0.0,Dummy most_frequent
+729,1,race-color,0,0.0,Dummy most_frequent
+729,0,race-color,0,0.0,Dummy most_frequent
+730,1,race-color,0,0.0,Dummy most_frequent
+730,0,race-color,0,0.0,Dummy most_frequent
+731,1,race-color,0,0.0,Dummy most_frequent
+731,0,race-color,0,0.0,Dummy most_frequent
+733,1,race-color,0,0.0,Dummy most_frequent
+733,0,race-color,0,0.0,Dummy most_frequent
+743,1,race-color,0,0.0,Dummy most_frequent
+743,0,race-color,0,0.0,Dummy most_frequent
+752,1,gender,0,0.0,Dummy most_frequent
+752,0,gender,0,0.0,Dummy most_frequent
+760,1,race-color,0,0.0,Dummy most_frequent
+760,0,race-color,0,0.0,Dummy most_frequent
+763,1,race-color,0,0.0,Dummy most_frequent
+763,0,race-color,0,0.0,Dummy most_frequent
+766,1,gender,0,0.0,Dummy most_frequent
+766,0,gender,0,0.0,Dummy most_frequent
+771,1,gender,0,0.0,Dummy most_frequent
+771,0,gender,0,0.0,Dummy most_frequent
+772,1,gender,0,0.0,Dummy most_frequent
+772,0,gender,0,0.0,Dummy most_frequent
+775,1,race-color,0,0.0,Dummy most_frequent
+775,0,race-color,0,0.0,Dummy most_frequent

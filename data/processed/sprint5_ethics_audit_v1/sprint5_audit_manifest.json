@@ -1,0 +1,31 @@
+{
+  "study": "Sprint 5 ethics and systematic error analysis",
+  "dataset_pairs": 778,
+  "test_pairs": 117,
+  "test_group_pairs": {
+    "gender": 39,
+    "race-color": 78
+  },
+  "models": [
+    "Qwen direct - Logistic Regression",
+    "Qwen decomposed - Random Forest",
+    "TFIDF word paired - Logistic Regression",
+    "TFIDF char paired - Logistic Regression",
+    "Qwen-only direct_score (threshold 0.5)",
+    "Dummy most_frequent"
+  ],
+  "qwen_identical_test_pairs": 97,
+  "qualitative_review_sample": 20,
+  "bootstrap_resamples": 5000,
+  "new_model_training": false,
+  "new_test_predictions": false,
+  "qwen_calls": false,
+  "limitations": [
+    "Bias_type represents stereotype category, not subject identity.",
+    "Post-test stratifications are exploratory.",
+    "Bootstrap intervals condition on frozen predictions.",
+    "Qualitative cases require manual interpretation.",
+    "Benchmark differences are not causal fairness estimates.",
+    "No deployment claims can be inferred from these results."
+  ]
+}

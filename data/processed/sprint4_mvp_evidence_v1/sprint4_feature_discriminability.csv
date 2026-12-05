@@ -1,0 +1,4 @@
+split,pairs,identical_vectors,fraction_identical
+Training,544,450,0.8272058823529411
+Validation,117,94,0.8034188034188035
+Test,117,97,0.8290598290598291

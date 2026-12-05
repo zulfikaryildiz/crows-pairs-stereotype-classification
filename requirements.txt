@@ -1,0 +1,10 @@
+# Curated replay dependencies, pinned to the supplied Windows Python 3.13 snapshot.
+# Ollama (external executable / server) is documented separately.
+numpy==2.4.2
+pandas==3.0.0
+scipy==1.17.1
+scikit-learn==1.8.0
+joblib==1.5.3
+requests==2.34.2
+PyYAML==6.0.3
+matplotlib==3.10.9
