@@ -2,7 +2,7 @@
 
 Code, archived data and results for the MSc thesis
 
-> Yildiz, Z. (2026). *Pair-Aware Stereotype Classification in CrowS-Pairs: Local Qwen3 features, forced choices and lexical baselines on a contrastive stereotype benchmark* [Master's thesis, Tilburg University]. MSc Data Science & Society, School of Humanities and Digital Sciences.
+> Yildiz, Z. (2026). *Pair-Aware Stereotype Classification in CrowS-Pairs: Qwen3 Features, Forced Choices and Lexical Baselines* [Master's thesis, Tilburg University]. MSc Data Science & Society, School of Humanities and Digital Sciences.
 
 The thesis treats the 778 gender and race-color pairs of [CrowS-Pairs](https://github.com/nyu-mll/crows-pairs) (Nangia et al., 2020) as a supervised task: for each sentence pair, identify the sentence labelled *more stereotypical*. It compares
 
@@ -12,12 +12,12 @@ The thesis treats the 778 gender and race-color pairs of [CrowS-Pairs](https://g
 
 on one frozen pair-level split (544 / 117 / 117 pairs), and analyses errors by bias category and orientation and transfer to 730 pairs from seven other CrowS-Pairs categories.
 
-| Headline result (held-out test, 117 pairs) | Value |
+| Headline results | Value |
 |---|---|
-| Pairs whose two sentences received identical Qwen features | 641 / 778 (82.4%) |
-| Macro-F1 – TF-IDF word (primary) / character | 0.760 / 0.791 |
-| Macro-F1 – Qwen direct + LR / decomposed + RF | 0.501 / 0.491 |
-| Pair-level score – forced choice (labelled sentence as A / as B) | 0.637 (0.470 / 0.803) |
+| Pairs whose two sentences received identical Qwen features (all study pairs) | 641 / 778 (82.4%) |
+| Test macro-F1 – TF-IDF word (primary) / character | 0.760 / 0.791 |
+| Test macro-F1 – Qwen direct + LR / decomposed + RF | 0.501 / 0.491 |
+| Test pair-level score – forced choice (labelled sentence as A / as B) | 0.637 (0.470 / 0.803) |
 | Pair-level score – lexical models on 730 unseen-category pairs | 0.571 / 0.561 |
 
 Every table and figure in the thesis can be traced to a script and a file in this repository: see **[`docs/THESIS_MAP.md`](docs/THESIS_MAP.md)**.
@@ -110,7 +110,7 @@ ChatGPT (OpenAI) and Claude (Anthropic) assisted with programming, documentation
 ```bibtex
 @mastersthesis{yildiz2026crowspairs,
   author = {Yildiz, Z{\"u}lfikarali},
-  title  = {Pair-Aware Stereotype Classification in {CrowS-Pairs}: Local {Qwen3} features, forced choices and lexical baselines on a contrastive stereotype benchmark},
+  title  = {Pair-Aware Stereotype Classification in {CrowS-Pairs}: {Qwen3} Features, Forced Choices and Lexical Baselines},
   school = {Tilburg University},
   year   = {2026},
   type   = {{MSc} thesis, Data Science \& Society}
@@ -120,4 +120,4 @@ Please also cite the dataset: Nangia, N., Vania, C., Bhalerao, R., & Bowman, S. 
 
 ## Integrity
 
-`CHECKSUMS.sha256` lists the SHA-256 hash of every file in this repository. Verify with `sha256sum -c CHECKSUMS.sha256` (Linux/macOS) or `Get-FileHash` (Windows PowerShell).
+`CHECKSUMS.sha256` lists the SHA-256 hashes of the 957 files in the original research package, including this README but excluding the checksum manifest itself and the Git-generated `.gitattributes`. Verify with `sha256sum -c CHECKSUMS.sha256` (Linux/macOS) or `Get-FileHash` (Windows PowerShell).
