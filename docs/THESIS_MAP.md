@@ -1,6 +1,6 @@
 # Thesis map: where every table, figure and number comes from
 
-Numbering follows the final thesis (Sections 1–7, Appendices A–E). "Script" is in `analysis/` unless stated otherwise; "Data" is the file the script reads or writes. `analysis/run_all.py` runs all scripts in the right order.
+Numbering follows the final thesis (Sections 1–7, Appendices A–F). "Script" is in `analysis/` unless stated otherwise; "Data" is the file the script reads or writes. `analysis/run_all.py` runs all scripts in the right order.
 
 ## Figures
 
@@ -12,14 +12,14 @@ Numbering follows the final thesis (Sections 1–7, Appendices A–E). "Script" 
 | Figure 4 | Identical Qwen feature vectors; within-pair differences | `extra_analysis.py` → `make_figs_final.py` | `results/qwen_pair_deltas.csv` |
 | Figure 5 | Correlations of the 11 Qwen features | `thesis_tables.py` → `make_figs_final.py` | `results/feature_corr.csv` |
 | Figure 6 | Macro-F1 per cross-validation fold | `thesis_tables.py` → `make_figs_final.py` | `results/cv_folds_long.csv` (from archived `fold_results.csv`) |
-| Figure 7 | Test pair-level score with 95% CI | `ext_analysis.py` → `make_figs_final.py` | `results/test_model_vs_chance.csv` |
-| Figure 8 | Test confusion matrices | `extra_analysis.py` → `make_figs_final.py` | `results/test_confusion.csv` |
-| Figure 9 | Forced choice by presentation order | `ext_analysis.py` → `make_figs_final.py` | `results/results.json` (from `experiment_c/Qwen_ForcedChoice_C_V2_Results/*_calls.jsonl`) |
-| Figure 10 | Subgroup differences (forest plot) | `make_figs_final.py` | `data/processed/sprint5_ethics_audit_v1/sprint5_subgroup_gaps_95ci.csv`, `sprint5_orientation_gap_bootstrap_corrected.csv` |
-| Figure 11 | Largest coefficients of the word model | `extra_analysis.py` → `make_figs_final.py` | `results/word_coefficients.csv` |
-| Figure 12 | Effect of re-weighting antistereo pairs | `ext_analysis.py` → `make_figs_final.py` | `results/dev_cv_grid.csv` |
-| Figure 13 | Transfer within, across and beyond categories | `ext_analysis.py` → `make_figs_final.py` | `results/transfer.csv` |
+| Figure 7 | Test confusion matrices | `extra_analysis.py` → `make_figs_final.py` | `results/test_confusion.csv` |
+| Figure 8 | Forced choice by presentation order | `ext_analysis.py` → `make_figs_final.py` | `results/results.json` (from `experiment_c/Qwen_ForcedChoice_C_V2_Results/*_calls.jsonl`) |
+| Figure 9 | Subgroup differences (forest plot) | `make_figs_final.py` | `data/processed/sprint5_ethics_audit_v1/sprint5_subgroup_gaps_95ci.csv`, `sprint5_orientation_gap_bootstrap_corrected.csv` |
+| Figure 10 | Largest coefficients of the word model | `extra_analysis.py` → `make_figs_final.py` | `results/word_coefficients.csv` |
+| Figure 11 | Effect of re-weighting antistereo pairs | `ext_analysis.py` → `make_figs_final.py` | `results/dev_cv_grid.csv` |
+| Figure 12 | Transfer within, across and beyond categories | `ext_analysis.py` → `make_figs_final.py` | `results/transfer.csv` |
 | Figure D1 | Regularisation grid | `ext_analysis.py` → `make_figs_final.py` | `results/dev_cv_grid.csv` |
+| Figure F1 | Test pair-level score with 95% CI | `ext_analysis.py` → `make_figs_final.py` | `results/test_model_vs_chance.csv` |
 
 ## Tables
 
